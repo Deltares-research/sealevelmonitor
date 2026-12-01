@@ -20,7 +20,7 @@ De tekst en figuren hieronder zijn identiek aan die in de infographics.
 
 :::{#fig-complex-overzichtsfiguur}
 
-![](documents\losse_figuren\complex_overzichtsfiguur.png)
+![](documents/losse_figuren/complex_overzichtsfiguur.png)
 
 :::
 
@@ -32,9 +32,9 @@ Voor ieder station wordt de relatieve zeespiegelstijging berekend en samen met d
 
 :::{#fig-waarmingen-combined layout-ncol=2}
 
-![GNSS](documents\losse_figuren\gnss.png){#fig-gnss}
+![GNSS](documents/losse_figuren/gnss.png){#fig-gnss}
 
-![Satelietaltimetrie](documents\losse_figuren\satellietaltimetrie.png){#fig-altimetrie}
+![Satelietaltimetrie](documents/losse_figuren/satellietaltimetrie.png){#fig-altimetrie}
 
 Satelietgebaseerde hoogtemetingen
 
@@ -52,7 +52,7 @@ De waterstandsmetingen worden geanalyseerd met een geavanceerd regressiemodel wa
 
 :::{#fig-componenten-zeespiegel}
 
-![](documents\losse_figuren\bijdrage_aan_zeespiegelstijging.png){width=4in}
+![](documents/losse_figuren/bijdrage_aan_zeespiegelstijging.png){width=4in}
 
 De verschillende componenten die geanalyseerd worden in de Zeespiegelmonitor
 
@@ -62,7 +62,7 @@ De verschillende componenten die geanalyseerd worden in de Zeespiegelmonitor
   
 :::{#fig-menpbouten}
 
-![](documents\losse_figuren\m_bout_en_p_bout.png){width=4in}
+![](documents/losse_figuren/m_bout_en_p_bout.png){width=4in}
 
 Schematische weergave van M- en P-bout.
 
@@ -85,10 +85,10 @@ Het controleren en vastleggen van de hoogtes van primaire merken gebeurt met lan
 
 :::{#fig-merken-combined}
 
-![](documents\losse_figuren\Merken.png){width=4in}
+![](documents/losse_figuren/merken.png){width=4in}
 
 
-![](documents\losse_figuren\kaart_merken.png)
+![](documents/losse_figuren/kaart_merken.png)
 
 Schematische weergave van de verschillende merken.
 
