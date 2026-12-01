@@ -64,8 +64,8 @@ acronyms:
     #   longname: Ministerie van Economische Zaken en Klimaat
     - shortname: GAM
       longname: Generalized Additive Model
-    # - shortname: GIA
-    #   longname: Glacial Isostatic Adjustment, postglaciale opheffing
+    - shortname: GIA
+      longname: Glacial Isostatic Adjustment, postglaciale opheffing
     - shortname: GLM
       longname: Generalized Linear Model
     # - shortname: GLOSSIS
