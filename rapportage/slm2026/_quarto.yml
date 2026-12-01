@@ -2,30 +2,6 @@ project:
   type: book
   title: Zeespiegelmonitor 2026
 
-subtitle: De stand van zaken over de zeespiegel
-author: Willem Stolte, Dorien Honingh, Nathalie Dees, Marc Hijma, Martin Verlaan, Marcel Taal
-client: Rijkswaterstaat, Ministerie van Infrastructuur en Watermanagement
-contact: Saskia van Gool
-reference: Reference
-keywords: Zeespiegelstijging, Kustbeleid, Zandsuppletie
-date: today
-projectnr: projectnummer
-documentid: documentid
-status: concept
-disclaimer: disclaimer
-
-auteuri: Willem Stolte
-auteurii: Dorien Honingh
-auteuriii: Nathalie Dees
-auteuriiii: Marc Hijma
-# auteuriiiii: Martin Verlaan
-# auteuriiiiii: Marcel Taal
-versioni: 0.9
-revieweri: Sanne Muis
-approvali: Nolte, A.
-publisheri: Deltares
-summary: summary
-
 execute: 
   echo: false
   warning: false
@@ -83,22 +59,6 @@ format:
     css:
         - styles.css
         - draft.css
-  # pdf:
-  #   # documentclass: scrreprt
-  #   fig-width: 6
-  #   fig-height: 4
-  #   fig-pos: H
-  #   template: deltares-report-template.tex
-  #   # extra_dependencies: ["flafter"]
-  #   include-in-header:
-  #     - preamble.tex
-  #   pdf-engine: pdflatex
-  #   keep_tex: true
-  #   # biblio-config: false
-  #   cite-method: natbib   # natbib
-  # # docx:
-  # #   default
-
   
 filters:
   - acronyms
@@ -113,7 +73,6 @@ acronyms:
 
 lang:
   nl
-
 
 editor: source
 
