@@ -21,7 +21,7 @@ De Zeespiegelmonitor gebruikt we gegevens van de 6 hoofdgetijdestations Vlissing
 
 :::{#fig-station-map}
 
-![](documents\Losse figuren\Kaart_hoofdgetijdenstations.png){width=60%}
+![](documents\losse_figuren\kaart_hoofdgetijdenstations.png){width=60%}
 
 Locatie van de zes hoofdstations
 
