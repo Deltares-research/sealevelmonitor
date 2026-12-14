@@ -8,6 +8,8 @@ execute:
   message: false
   freeze: auto
 
+is-concept: true
+
 book:
   title: "Zeespiegelmonitor 2026"
   author: "Willem Stolte, Dorien Honingh, Nathalie Dees, Marc Hijma, Martin Verlaan, Marcel Taal"

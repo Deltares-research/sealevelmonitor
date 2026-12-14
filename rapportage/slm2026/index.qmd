@@ -6,19 +6,15 @@ params:
 
 # Voorwoord {.unnumbered}
 
-```{r}
-#| echo: false
-#| results: asis
+::: {.content-visible when-meta="is-concept"}
 
-if (params$draft) {
-  cat(
-    "**Disclaimer**",
-"Dit is een work-in-progress versie van de Zeespiegelmonitor. Niets hieruit mag worden gebruikt zonder expliciete toestemming van de eerste auteur."
-    , sep = "\n\n")
-}
-```
+Let op: dit document heeft de status concept.
+
+De inhoud is voorlopig en kan nog worden gewijzigd. Aan deze versie kunnen geen definitieve conclusies worden verbonden.
+
+:::
 
 
 De Zeespiegelmonitor rapporteert elke 4 jaar uitgebreid over de stand van zaken omtrent de zeespiegel aan de Nederlandse kust. Het onderzoek wordt uitgevoerd in opdracht van het Ministerie van Infrastructuur en Waterstaat in het kader van het kustbeleid. 
 
-In dit rapport zijn bijdragen van het KNMI (Dewi Le Bars) verwerkt in @sec-budget-methode, @sec-budget, @sec-scenarios, @sec-ijmuiden en @sec-onzekerheid-zeespiegelbudgetten. 
+In dit rapport zijn bijdragen van Dewi Le Bars \acr{KNMI} verwerkt in @sec-budget-methode, @sec-budget, @sec-scenarios, @sec-ijmuiden en @sec-onzekerheid-zeespiegelbudgetten. 
