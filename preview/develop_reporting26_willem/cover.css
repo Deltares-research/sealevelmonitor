@@ -1,0 +1,64 @@
+.report-cover {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  min-height: 450px;
+
+  background-image: url("images/voorkant2026.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+/* Donkere gradient voor leesbaarheid */
+.report-cover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.65),
+    rgba(0, 0, 0, 0.25)
+  );
+}
+
+/* Verberg de automatisch gegenereerde datum op de HTML-homepage */
+#title-block-header .date {
+  display: none;
+}
+
+.report-cover-text {
+  position: relative;
+  z-index: 1;
+
+  padding: 3rem;
+  color: white;
+}
+
+.report-cover-text h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: white;
+}
+
+.report-cover-text h3 {
+  font-size: 1.5rem;
+  color: white;
+}
+
+.cover-caption {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #666;
+  text-align: right;
+  margin-top: 0.4rem;
+  margin-bottom: 2rem;
+}
