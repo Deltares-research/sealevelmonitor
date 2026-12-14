@@ -1,30 +1,21 @@
-\documentclass[ddraft]{deltares_report}
+\documentclass[dutch, ddraft]{deltares_subsidy_report}
 
 $for(include-in-header)$
 $include-in-header$
 $endfor$
 
-
-% \providecommand{\tightlist}{%
-%   \setlength{\itemsep}{0pt}
-%   \setlength{\parskip}{0pt}
-% }
 \providecommand{\tightlist}{\relax}
 \providecommand{\pandocbounded}[1]{#1}
 
-% \usepackage{tcolorbox}
-% \tcbuselibrary{skins}
-% \tcbuselibrary{breakable}
-% \usepackage{xcolor}
-% 
-% \definecolor{quarto-callout-note-color}{RGB}{7,89,133}
-% \definecolor{quarto-callout-tip-color}{RGB}{0,128,0}
-% \definecolor{quarto-callout-warning-color}{RGB}{255,140,0}
-% \definecolor{quarto-callout-important-color}{RGB}{220,20,60}
-% \definecolor{quarto-callout-caution-color}{RGB}{178,34,34}
-
 \widowpenalties=1 10000 %dont break paragraphs over pages
 \raggedbottom %dont break paragraphs over pages
+
+$if(frontcover)$ 
+\renewcommand{\FrontCover}{% 
+  \includegraphics[width=182mm,height=182mm,keepaspectratio
+  ]{$frontcover$}
+} 
+$endif$
 
 \begin{document}
 
@@ -33,9 +24,8 @@ $endfor$
 \author{$author$}
 % \partner{Partners}
 
-\client{$client$}
 \contact{$contact$}
-\reference{$reference$}
+\reference{SITO PS - IenW}
 \keywords{$keywords$}
 
 \version{$version$}
@@ -57,6 +47,7 @@ $endfor$
 \revieweri{$reviewer$}
 \approvali{$approvali$}
 \publisheri{$publisheri$}
+\coverPhoto{$coverphoto$}
 
 \summary{$summary$}
 
