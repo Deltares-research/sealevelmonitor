@@ -1,6 +1,6 @@
 project:
   type: book
-  title: Zeespiegelmonitor 2026
+  title: "Zeespiegelmonitor 2026"
 
 execute: 
   echo: false
@@ -12,9 +12,8 @@ is-concept: true
 
 book:
   title: "Zeespiegelmonitor 2026"
-  author: "Willem Stolte, Dorien Honingh, Nathalie Dees, Marc Hijma, Martin Verlaan, Marcel Taal"
+  # author: "Willem Stolte, Dorien Honingh, Nathalie Dees, Marc Hijma, Martin Verlaan, Marcel Taal"
   date: today
-  image: images\gnss_satelliet.png
   page-navigation: true
   favicon: assets/icon-deltares.svg
   page-footer: 
@@ -61,6 +60,8 @@ format:
     css:
         - styles.css
         - draft.css
+        - cover.css
+    title-block-style: none
   
 filters:
   - acronyms

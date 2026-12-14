@@ -1,7 +1,32 @@
----
-params:
-  draft: true
----
+
+
+::: {.content-visible when-format="html"}
+
+::: {.report-cover} 
+
+::: {.report-cover-text}
+
+# Zeespiegelmonitor 2026 {-}
+
+### De stand van zaken over de zeespiegel {-}
+
+Willem Stolte, Marcel Taal, Marc Hijma, Nathalie Dees en Martin Verlaan (Deltares)
+
+Dorien Honingh (HKV Lijn in Water)
+
+December 2026 
+
+::: 
+
+:::
+
+::: {.cover-caption} 
+
+Foto: Getijdemeetstation Hoek van Holland en een illustratie uit de infographics uit bijlage B. 
+
+:::
+
+:::
 
 
 # Voorwoord {.unnumbered}
