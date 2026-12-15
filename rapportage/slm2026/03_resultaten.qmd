@@ -227,9 +227,9 @@ Ter vergelijking zijn twee reeksen geplot met het gecombineerde CMEMS product, Ã
 
 ::: {#fig-sat-comparison layout-ncol=2}
 
-![](images/sea_surface_height_trend_ijmuiden.png){width=80%} 
+![](images/sea_surface_height_trend_ijmuiden.png){width=7cm}
 
-![](images/sea_surface_height_trend_vlissingen.png){width=80%}
+![](images/sea_surface_height_trend_vlissingen.png){width=7cm}
 
 Sea Surface Height Anomalie (zeespiegelverandering) gecombineerd satellietproduct (a) nabij Vlissingen en (b) nabij IJmuiden. De trend is berekend over de periode 1993-2025 [@CMEMS2024].
 
