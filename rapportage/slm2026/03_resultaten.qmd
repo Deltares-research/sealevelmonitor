@@ -201,7 +201,7 @@ De analyse en bepaling van de zeespiegelstijging aan de Nederlandse kust gebeurt
 
 :::{#fig-slr-hoofdstations}
 
-![](https://github.com/Deltares-research/sealevelmonitor/raw/develop_reporting26_willem/analysis/sealevelmonitor/10_sealevelanalysis_files/figure-gfm/prediction-plot_preferred-model-1.png){width=100%}
+![](images/prediction-plot_preferred-model-1.png){width=100%}
 
 Gemeten Zeespiegel (gecorrigeerd voor windopzet en nodaal getij) met het voorkeursmodel (gebroken lineair) voor alle hoofdstations.
 
@@ -211,7 +211,7 @@ De snelheid van zeespiegelstijging vóór de knik in 1993 is bij de stations in 
 
 :::{#fig-slr-hoofdstations-compared}
 
-![](https://github.com/Deltares-research/sealevelmonitor/raw/main/analysis/sealevelmonitor/10_sealevelanalysis_files/figure-gfm/zss-mainstations-1.png){width=80%}
+![](images/zss-mainstations-1.png){width=80%}
 
 Zeespiegelstijging voor de hoofdstations. De stijging is opgesplitst in die van vóór 1993 en de extra toename na 1993, waarbij de totale hoogte de huidige zeespiegelstijging (vanaf 1993) weergeeft.
 

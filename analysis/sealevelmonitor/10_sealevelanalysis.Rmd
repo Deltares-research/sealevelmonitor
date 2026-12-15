@@ -692,6 +692,8 @@ parameterTable %>%
   geom_col(aes(fill = term)) +
   ylab("zss in mm/jaar")
 
+ggsave("zss-mainstations-1.png", path = params$imagepath, width = 7, height = 3)
+
 ```
 
 
