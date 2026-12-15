@@ -412,7 +412,7 @@ plot_station_website_broken_squared <- function(
               linetype = 1,
               size = symbolsize, 
               alpha = 1) +
-    annotation_custom(rlogo, xmin = accellerationyear, xmax = 2015, ymin = -30, ymax = -25) +
+    annotation_custom(rlogo, xmin = 1993, xmax = 2025, ymin = -25, ymax = -20) +
     coord_cartesian(ylim = c(NA, NA)) +
     xlab("jaar") +
     ylab("zeespiegel in cm tov NAP (2005)") +

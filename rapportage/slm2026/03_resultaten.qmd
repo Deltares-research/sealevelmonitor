@@ -9,7 +9,7 @@ acronyms:
 
 # Resultaten {#sec-resultaten}
 
-Dit hoofdstuk beschrijft de resultaten tot en met 2025. Na de bespreking volgt een vergelijking met wat anderen rapporteren over de Nederlandse zeespiegel. Het hoofdstuk sluit af met bespreking van de verschillen binnen Nederland en de vergelijking met satellietmetingen.
+Dit hoofdstuk beschrijft de resultaten tot en met 2025. Na de bespreking volgt een vergelijking met bodemdaling, een korte beschouwing over de verschillende componenten waaruit de zeespiegelstijging is opgebouwd en een vergelijking met lange termijnprojecties. Het hoofdstuk sluit af met bespreking van de verschillen binnen Nederland en de vergelijking met satellietmetingen.
 
 ## De zeespiegel stijgt in Nederland
 
@@ -25,7 +25,7 @@ Het gemiddelde van de gemeten zeespiegel (open symbolen) en gemeten zeespiegel g
 
 ## Voorkeursmodel {#sec-voorkeursmodel}
 
-@sec-modelkeuze legt uit hoe tot een voorkeursmodel is gekomen om de huidige stijging van de zeespiegel zo goed mogelijk te beschrijven. De berekeningen die leiden tot deze keuze staan in een [online rekendocument](https://github.com/Deltares-research/sealevelmonitor/blob/reporting26_final/analysis/sealevelmonitor/10_sealevelanalysis.md). Net als in de vorige rapportage is van de geteste modellen het gebroken lineaire model het best passend. Dit volgt uit de waarde waarde van het \acr{AIC}. Dit model blijkt het gemeten signaal (inclusief correctie voor windopzet en getij) significant beter te beschrijven dan een lineair model. De zeespiegel gaat in deze beschrijving vanaf het begin van de jaren ’90 (gebruikt is 1993) sneller stijgen (@sec-versnelling-methods).
+@sec-modelkeuze legt uit hoe tot een voorkeursmodel is gekomen om de huidige stijging van de zeespiegel zo goed mogelijk te beschrijven. De berekeningen die leiden tot deze keuze staan in een [online rekendocument](https://github.com/Deltares-research/sealevelmonitor/blob/reporting26_final/analysis/sealevelmonitor/10_sealevelanalysis.md). Net als in de vorige rapportage is van de geteste modellen het gebroken lineaire model het best passend. Dit volgt uit de waarde waarde van het \acr{AIC}. Dit model blijkt het gemeten signaal (inclusief correctie voor windopzet en getij) significant beter te beschrijven dan een lineair model. De zeespiegel gaat volgens dit model vanaf het begin van de jaren ’90 (gebruikt is 1993) sneller stijgen (@sec-versnelling-methods).
 
 Het alternatieve model met een versnellingsterm is het gebroken kwadratische model  (@sec-modelkeuze). Dit model heeft een iets lagere \acr{AIC} dan het gebroken lineaire model. Het heeft ook een hogere vrijheidsgraad dan het gebroken lineaire model. Het is echter fysisch beter verklaarbaar (@Slangen2016, @Dangendorf2019). We laten daarom resultaten voor beide modellen zien. Het zal blijken dat de uitkomsten van de modellen weinig van elkaar verschillen.
 
@@ -57,11 +57,11 @@ Gemeten zeespiegel, voor windopzet gecorrigeerde waarden, en de trend met gebrui
 
 :::
 
-Vanwege de hogere AIC-score en de consistentie met de vorige rapportage houdt dit rapport de uitkomsten uit het gebroken lineaire model als primair te presenteren resultaat aan. Uit de berekende trendlijn volgen de volgende conclusies over de zeespiegelstijging aan de Nederlandse kust:
+Vanwege de hogere AIC-score en de consistentie met de vorige rapportage gebruikt dit rapport het gebroken lineaire model als primair te presenteren resultaat. Uit de berekende trendlijn volgen de volgende conclusies over de zeespiegelstijging aan de Nederlandse kust ($\pm$ SE):
 
-- De lineaire trend tot 1993 bedraagt 1,8 +/- 0,1 (SE) mm/jaar.
-- De extra trend na 1993 bedraagt 1,4 +/- 0,3 (SE) mm/jaar.
-- Na 1993 is de totale trend verhoogd en bedraagt 3,2 +/- 0,3 (SE) mm/jaar (95%BI = 2.68 - 3.69 mm/jr).
+- De lineaire trend tot 1993 bedraagt 1,8 $\pm$ 0,1 mm/jaar.
+- De extra trend na 1993 bedraagt 1,4 $\pm$ 0,3 mm/jaar.
+- Na 1993 is de totale trend verhoogd en bedraagt 3,2 $\pm$ 0,3 (SE) mm/jaar (95%BI = 2.68 - 3.69 mm/jr).
 
 Deze stijging is relatief ten opzichte van de bovenkant van de Pleistocene zandlaag. 
 
@@ -77,7 +77,7 @@ Gemeten zeespiegel zonder correcties (height), trend (fitted_total) en de bijdra
 
 ## Huidige zeespiegelhoogte {#sec-huidige-zeespiegelhoogte}
 
-De gemeten zeespiegel lag in 2023 en 2024 (twee jaar op rij) ruim boven de verwachte zeespiegel (@fig-huidige-zeespiegel en @tbl-zeespiegelgetallen). Dit was nog niet eerder gebeurd sinds 1950. In 2025 was de gemeten zeespiegel een stuk lager. Dit zijn belangrijke observaties, omdat een grote afwijking van metingen ten opzichte van het model, vooral in de “uiteinden”, erop kan wijzen dat het gebruikte model moet worden herzien. Op dit moment is daar nog geen aanleiding toe.
+De gemeten zeespiegel lag in 2023 en 2024 (twee jaar op rij) ruim boven de verwachte zeespiegel (@fig-huidige-zeespiegel en @tbl-zeespiegelgetallen). Dit was nog niet eerder gebeurd sinds 1950. In 2025 was de gemeten zeespiegel een stuk lager. Dit zijn belangrijke observaties, omdat een grote afwijking van metingen ten opzichte van het model, vooral in de “uiteinden”, erop kan wijzen dat het gebruikte model moet worden herzien. Omdat dit nu nog maar om drie meetpunten gaat, zien we daar nu nog geen aanleiding toe. Dit zal per jaar ge-evalueerd worden.
 
 : Gemiddelde zeespiegel zonder en met windopzeteffect, en de geschatte hoogte van het nodaal getij per jaar ten opzichte van NAP2005 voor de laatste 10 jaar. {#tbl-zeespiegelgetallen}
 
@@ -97,9 +97,9 @@ De gemeten zeespiegel lag in 2023 en 2024 (twee jaar op rij) ruim boven de verwa
 
 ## Windopzetcorrectie {#sec-windopzetcorrectie}
 
-De windopzet wordt berekend met het \acr{GTSM} (zie @sec-windopzet). Vergeleken met de vorige rapportage in 2022 zijn de berekeningen met het \acr{GTSM} uitgebreid met de jaren 2022-2025, maar ook met eerdere jaren 1950-1978. Hierdoor is er nu een ruim 70 jaar lange serie voor berekende windopzet. Voor de  periode vóór 1950 gebruiken we de gemiddelde opzet (per station) over alle beschikbare jaren. 
+De windopzet wordt berekend met het \acr{GTSM} (zie @sec-windopzet). Vergeleken met de vorige rapportage in 2022 zijn de berekeningen met het \acr{GTSM} uitgebreid met de jaren 2022-2025, maar ook met eerdere jaren 1950-1978. Hierdoor is er nu een ruim 70 jaar lange serie voor berekende windopzet. Voor de  periode vóór 1950 gebruiken we de gemiddelde opzet (per station), berekend met \acr{GTSM}, over alle beschikbare jaren. 
 
-De windopzet zelf vertoont over de beschikbare jaren geen trend zoals te zien is in dit  [rekendocument](https://github.com/Deltares-research/sealevelmonitor/blob/reporting26_final/analysis/gtsm/compare_gtsm_wind.md#check-if-there-is-a-trend-in-surge_mm-from-gtsm). 
+Er is een redelijke hoeveelheid interjaarlijkse variabiliteit, maar de windopzet zelf vertoont over de beschikbare jaren geen trend zoals te zien is in dit  [rekendocument](https://github.com/Deltares-research/sealevelmonitor/blob/reporting26_final/analysis/gtsm/compare_gtsm_wind.md#check-if-there-is-a-trend-in-surge_mm-from-gtsm). 
 
 De correctie van de zeespiegel voor windopzet gebeurt als afwijking van het jaargemiddelde ten opzichte van het langjarig gemiddelde (@sec-windopzet). We noemen dit de windopzetanomalie (@fig-opzetanomalie). De correctie zorgt dus alleen voor een kleinere variatie, maar heeft geen invloed op de gemiddelde zeespiegelstand over de jaren. Voor de periode vóór 1950 is er geen berekende windopzet, waardoor de windopzetanomalie nul is. Over de laatste jaren is er veel variatie in gemiddelde windopzetanomalie, met 2023 en 2024 als uitschieters naar boven en een vrij lage windopzet in 2025.
 
@@ -124,7 +124,7 @@ Het residu in @fig-huidige-zeespiegel-componenten is de variatie die overblijft 
 
 ## Bodemdaling en zeespiegelstijging {#sec-bodemdaling}
 
-Bij alle getijdenstations bestaat het gemeten relatieve zeespiegelstijgingssignaal voor een deel uit lange-termijn geologische bodemdaling [@Hijma2025b]. Deze daling wordt hoofdzakelijk veroorzaakt door tektonische en glacio-isostatische bodemdaling en heeft dalingssnelheden die van zuid naar noord toenemen van circa 2 naar 5 cm/eeuw (@fig-totgeol100yr). De metingen worden hier niet voor gecorrigeerd en de via PSMSL beschikbare zeespiegeldata omvatten dus deze lange-termijn geologische bodemdalingscomponent.
+Bij alle getijdenstations bestaat het gemeten relatieve zeespiegelstijgingssignaal voor een deel uit bodemdaling, zowel lange-termijn geologische bodemdaling [@Hijma2025b] als bodemdaling door gaswinning. De lange-termijn daling wordt hoofdzakelijk veroorzaakt door tektonische en glacio-isostatische bodemdaling en heeft dalingssnelheden die van zuid naar noord toenemen van circa 2 naar 5 cm/eeuw (@fig-totgeol100yr). De metingen worden hier niet voor gecorrigeerd en de via PSMSL beschikbare zeespiegeldata omvatten dus deze lange-termijn geologische bodemdalingscomponent.
 
 :::{#fig-totgeol100yr}
 
@@ -136,7 +136,7 @@ Geologische bodemdaling per 100 jaar [@Hijma2025b]
 
 Er zijn twee stations waar ook bodemdaling door gaswinning heeft plaatsgevonden, namelijk Hoek van Holland en Delfzijl. Bij Hoek van Holland gaat het om minder dan 2 cm in de laatste decennia en gaan we er vanuit dat deze daling in het zeespiegelsignaal zit. De verwachte daling door gaswinning in de komende decennia is minder dan 1 cm [@Hijma2026]. Gezien de kleine en afnemende invloed op de totale relatieve zeespiegelstijging wordt de gepubliceerde meetreeks van Hoek van Holland niet gecorrigeerd voor de bijdrage van gaswinning aan de bodemdaling. Deze bijdrage wordt wel meegenomen in de berekening van de absolute zeespiegelstijging.
 
-De daling bij Delfzijl is veel groter geweest en bedraagt ongeveer 30 cm sinds 1963. Voor Delfzijl weten we zeker dat vrijwel alle bodemdaling sinds 1973 niet in de zeespiegeldata zit, maar dat de metingen gecorrigeerd worden [@Jong1973, punt 5]. Dit betekent dat de relatieve zeespiegelstijging bij Delfzijl eigenlijk sneller gaat dan in PSMSL gepubliceerd wordt, omdat de daling door gaswinning niet meegenomen wordt. Tussen de start van de gaswinning in Groningen in 1963 en 1973 daalde de bodem bij Delfzijl ongeveer 7 cm. Wij gaan er hier vanuit dat deze daling op dezelfde manier is behandeld als de daling na 1973, conform [@Jong1973, punt 5], en dus niet in het zeespiegelsignaal zit. Door het stoppen met gaswinning uit het Groningen gasveld is de daling bij het station sterk afgenomen en naar verwachting zal deze nog slechts enkele centimeters bedragen in de komende decennia [@Hijma2026].
+De bodemdaling bij Delfzijl is veel groter geweest en bedraagt ongeveer 30 cm sinds 1963. Voor Delfzijl weten we zeker dat vrijwel alle bodemdaling sinds 1973 niet in de zeespiegeldata zit, omdat de metingen gecorrigeerd worden [@Jong1973, punt 5]. Dit betekent dat de relatieve zeespiegelstijging bij Delfzijl in werkelijkheid sneller gaat dan in PSMSL gepubliceerd wordt, omdat de daling door gaswinning niet meegenomen wordt. Tussen de start van de gaswinning in Groningen in 1963 en 1973 daalde de bodem bij Delfzijl ongeveer 7 cm. Wij gaan er hier vanuit dat deze daling op dezelfde manier is behandeld als de daling na 1973, conform [@Jong1973, punt 5], en dus niet in het zeespiegelsignaal zit. Door het stoppen met gaswinning uit het Groningen gasveld is de daling bij het station sterk afgenomen en naar verwachting zal deze nog slechts enkele centimeters bedragen in de komende decennia [@Hijma2026].
 
 Station Harlingen wordt waarschijnlijk enigszins beïnvloed door bodemdaling door zoutwinning, al is de invloed volgens de modellering momenteel zeer gering en van recente datum. De zoutwinning vindt plaats onder de Waddenzee ten westen van Harlingen. Naar verwachting zal hierdoor de komende 30 jaar een aantal centimeter bodemdaling optreden bij Harlingen [@Hijma2025c; @Hijma2026]. De onzekerheid hierin is echter groot en een kleine verschuiving in de vorm of positie van de bodemdalingsschotel kan resulteren in ‘geen extra bodemdaling’ of ‘nog enkele centimeters meer’. De extra bodemdaling wordt gemonitord, waardoor een eventuele impact op de zeespiegelmetingen goed in beeld zal komen.
 
@@ -152,7 +152,7 @@ Station Harlingen wordt waarschijnlijk enigszins beïnvloed door bodemdaling doo
 | Harlingen | 0,37 | 0 | 0,37 | 3,60 | 3,2 |
 | *Delfzijl* | *0,39* | *4* | *4,39* | *3,83* | *3,4* |
 
-: Uitsplitsing bodemdaling [op basis van @Hijma2025b and @Hijma2026] en zeespiegelstijging per station (dit rapport). Geologische bodemdaling is constant op tijdschalen van eeuwen. De dalingssnelheid door winning is berekend voor de periode 1996-2025. Voor Delfzijl is bij de bepaling van de absolute zeespiegelsnelheid aangenomen dat de waterstandsmetingen gecorrigeerd zijn voor de daling door winning (zie ook tekst). De gemiddelde relatieve zeespiegelstijging is bepaald over de periode 1993 - 2025 (gebroken lineair model). {#tbl-bodemdalingscomponenten}
+: Uitsplitsing bodemdaling [op basis van @Hijma2025b and @Hijma2026] en \acr{ZSS} per station (dit rapport). Geologische bodemdaling is constant op tijdschalen van eeuwen. De dalingssnelheid door winning is berekend voor de periode 1996-2025. Voor Delfzijl is bij de bepaling van de absolute zeespiegelsnelheid aangenomen dat de waterstandsmetingen gecorrigeerd zijn voor de daling door winning (zie ook tekst). De gemiddelde relatieve zeespiegelstijging is bepaald over de periode 1993 - 2025 (gebroken lineair model). {#tbl-bodemdalingscomponenten}
 
 </br>
 
@@ -182,7 +182,7 @@ Dit budget maakt het mogelijk om de waargenomen verandering van de zeespiegel to
 
 ## Vergelijking met lange termijn projecties {#sec-scenarios}
 
-De geprojecteerde zeespiegelwaarden van KNMI24 sluiten goed aan op de zeespiegelmetingen (gecorrigeerd voor windopzetvariatie en getij). De geprojecteerde zeespiegelstijging is op het oog iets groter dan de modelfit door de metingen. De hogere metingen voor de jaren 2023 en 2024 maken de aansluiting bijna naadloos.
+De geprojecteerde zeespiegelwaarden van KNMI24 sluiten goed aan op de zeespiegelmetingen (gecorrigeerd voor windopzetvariatie en getij). De geprojecteerde zeespiegelstijging is op het oog iets groter dan de modelfit door de metingen. Echter de hogere metingen voor de jaren 2023 en 2024 maken de aansluiting tussen metingen en projectiesbijna naadloos.
 
 :::{#fig-metingen-projecties}
 
@@ -221,7 +221,7 @@ Door de aanleg van de Afsluitdijk zijn de verdeling van stromingen, getij en zou
 
 ## Vergelijking met satellietmetingen
 
-In [@Stolte2022] is een vergelijking gemaakt tussen de metingen van Rijkswaterstaat en de met zeespiegelstand gemeten door satelieten met gebruik van de MEaSURE dataset, gedownload via de NASA Tool. Inmiddels kan er vanaf het Europese Copernicus Marine Services (CMEMS) een gecombineerd sateliet (L4 Sea Surface Height & Derived Variables) product worden gedownload. In het huidige CMEMS product kunnen lokale waterhoogtes nog met een onzekerheid van \~5 cm verschillen, rond de Nederlandse kust zijn onzekerheden van \~10 cm te verwachten. Een van de oorzaken van de grotere onzekerheid bij de kust komt doordat de validatie van het satellietproduct uitgevoerd wordt op de open oceaan, wat andere omstandigheden heeft dan kustgebieden [@CMEMS2024]. De resolutie van het huidige CMEMS product ligt rond de 1/8 graden wat ongeveer overeenkomt met 7 km N-Z en \~4-5 km O-W rondom Nederland.
+In [@Stolte2022] is een vergelijking gemaakt tussen de metingen van Rijkswaterstaat en de met zeespiegelstand gemeten door satelieten met gebruik van de MEaSURE dataset, gedownload via de NASA SEa Level Tool. Inmiddels kan er vanaf het Europese Copernicus Marine Services (CMEMS) een gecombineerd sateliet (L4 Sea Surface Height & Derived Variables) product worden gedownload. 
 
 Ter vergelijking zijn twee reeksen geplot met het gecombineerde CMEMS product, één nabij IJmuiden en één nabij Vlissingen (@fig-sat-comparison). De resultaten zijn 4,6 mm/jaar voor Vlissingen en 3,9 mm/jaar voor IJmuiden ten opzichte van de globale geoïde. Deze waarden (gemeten via satellietaltimetrie) zijn hoger dan die berekend uit de getijdestations gecombineerd met bodemdaling (@tbl-bodemdalingscomponenten), waar de waarden 2.9 respectievelijk 3.0 mm/jaar waren. 
 
@@ -234,6 +234,8 @@ Ter vergelijking zijn twee reeksen geplot met het gecombineerde CMEMS product, �
 Sea Surface Height Anomalie (zeespiegelverandering) gecombineerd satellietproduct (a) nabij Vlissingen en (b) nabij IJmuiden. De trend is berekend over de periode 1993-2025 [@CMEMS2024].
 
 :::
+
+In het huidige CMEMS product kunnen lokale waterhoogtes nog met een onzekerheid van \~5 cm verschillen, rond de Nederlandse kust zijn onzekerheden van \~10 cm te verwachten. Een van de oorzaken van de grotere onzekerheid bij de kust komt doordat de validatie van het satellietproduct uitgevoerd wordt op de open oceaan, wat andere omstandigheden heeft dan kustgebieden [@CMEMS2024]. De resolutie van het huidige CMEMS product ligt rond de 1/8 graden wat ongeveer overeenkomt met 7 km N-Z en \~4-5 km O-W rondom Nederland.
 
 
 ::: {.content-visible when-format="html"}

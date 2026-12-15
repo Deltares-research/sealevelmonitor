@@ -16,7 +16,7 @@ params:
   startyear: 1890
   wind_or_surge_type: GTSM
   include_ddl: FALSE
-  overwrite: TRUE
+  overwrite: FALSE
   station:
   - Netherlands (without Delfzijl)
   modeltype:
@@ -402,14 +402,14 @@ p = plot_station_website_broken_squared(
 p
 
 # different formats for publication. possibly change way of saving e.g. use dpi iso width and height. 
-# 
+if(params$overwrite){
 ggsave(paste0("../../rapportage/slm2026/images/sl_web", params$modeltype, ".png"), width = 8, height = 5)
 
 ggsave(paste0("../../results/sl_web_", params$station, params$modeltype, ".png"), width = 8, height = 5)
 ggsave(paste0("../../results/sl_web_", params$station, params$modeltype, ".svg"), width = 8, height = 5)
 ggsave(paste0("../../results/sl_web_", params$station, params$modeltype, ".eps"), width = 8, height = 5)
 ggsave(paste0("../../results/sl_web_", params$station, params$modeltype, ".pdf"), width = 8, height = 5)
-
+}
 
 
 ```
@@ -481,7 +481,7 @@ parameterTable <- models %>%
   kableExtra::kable(
     parameterTable,
     caption = caption_text, 
-    digits = 2
+    digits = 5
     )
 
 ```

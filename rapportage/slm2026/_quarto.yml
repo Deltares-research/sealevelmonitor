@@ -51,7 +51,7 @@ bibliography:
   - bib/dees.bib
   - bib/dewi.bib
 
-link-citations: false
+link-citations: true
 
 format:
   html:
