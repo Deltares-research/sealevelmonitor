@@ -2,7 +2,7 @@
   workflow_dispatch:
   push:
     branches:
-      - disabled-temporarily
+      - reporting26_final
 
 name: Quarto Publish
 
