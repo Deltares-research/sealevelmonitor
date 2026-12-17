@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nl" xml:lang="nl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Bijlage C — Het gebruik van het Global Tide and Surge Model (GTSM) in de Zeespiegelmonitor en verdere ontwikkeling. – Zeespiegelmonitor 2026</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./09_appendix_D.html" rel="next">
+<link href="./07_appendix_B.html" rel="prev">
+<link href="./assets/icon-deltares.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-7f90018ea2137fa0b44b512d8c33fdce.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Geen resultaten",
+    "search-matching-documents-text": "Gevonden documenten",
+    "search-copy-link-title": "Kopieer link om te zoeken",
+    "search-hide-matches-text": "Extra overeenkomsten verbergen",
+    "search-more-match-text": "meer overeenkomst in dit document",
+    "search-more-matches-text": "meer overeenkomsten in dit document",
+    "search-clear-button-title": "Wissen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuleren",
+    "search-submit-button-title": "Verzenden",
+    "search-label": "Zoeken"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="draft.css">
+<link rel="stylesheet" href="cover.css">
+</head>
+
+<body class="nav-sidebar floating nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    </a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Zeespiegelmonitor 2026</span>
+    </a>
+  </div>
+        <div class="quarto-navbar-tools tools-end">
+</div>
+          <div id="quarto-search" class="" title="Zoeken"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Schakel zijbalknavigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06_appendix_A.html">Bijlagen</a></li><li class="breadcrumb-item"><a href="./08_appendix_C.html"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Het gebruik van het Global Tide and Surge Model (GTSM) in de Zeespiegelmonitor en verdere ontwikkeling.</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Schakel zijbalknavigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Zeespiegelmonitor 2026</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./005_samenvatting.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Samenvatting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_inleiding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Inleiding</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_methodiek.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Methodiek</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_resultaten.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Resultaten</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_discussie.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Discussie</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_literatuur.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Literatuur</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Bijlagen</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Schakel sectie">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_appendix_A.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Bodemdalingscomponenten</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_appendix_B.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Metingen van de zeespiegel</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_appendix_C.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Het gebruik van het Global Tide and Surge Model (GTSM) in de Zeespiegelmonitor en verdere ontwikkeling.</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_appendix_D.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Vragen over de Zeespiegelmonitor</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_appendix_E.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Variatie van de zeespiegel in de Waddenzee</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11_appendix_F.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">GNSS hoogtebepaling van de meetstations?</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+<div class="quarto-sidebar-footer"><div class="sidebar-footer-item">
+
+    <div class="sidebar-footer">
+      <p class="sidebar-footer__label">Author</p>
+      <p class="sidebar-footer__author">
+        Deltares, Ministery of Infrastructure and Water Management</p>
+      <div class="sidebar-footer__logos">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 400 130">
+          <path d="M86.5 63.9c0-22.4-12.6-31.6-33-31.6-6.4 0-12.6 0-15.8.2s-5.2.6-5.2 3.8v61.2a177.7 177.7 0 0 0 18.2 1c20.8 0 35.8-12.2 35.8-34.6Zm-13.4 1c0 14.4-8.8 23-21.2 23a42.74 42.74 0 0 1-6.8-.5V43s3.6-.3 7.6-.3c14.4 0 20.4 7.8 20.4 22.2Zm20.2 9c0 16.4 8 24.6 24.4 24.6a43.47 43.47 0 0 0 15.2-2.6v-9.4a43.59 43.59 0 0 1-13.6 2.4c-8.8 0-13.6-4.6-13.6-13.4h24.6c4 0 5.6-1 5.6-3.8v-1.8c0-12-6.4-21.4-20-21.4-14.4 0-22.6 11-22.6 25.4Zm22.2-16.2c5.2 0 8 3.6 8 9.6h-17.6c.8-6 4.4-9.6 9.6-9.6Zm42-25.2h-6.8c-4 0-5.6 1-5.6 3.8v46.4c0 11.2 3.4 15.8 12.6 15.8a28.39 28.39 0 0 0 8.2-1.3v-9.1a18.68 18.68 0 0 1-4.2.6c-2.5 0-4.2-1.2-4.2-6.4Zm28.4 0h-6.6c-4 0-5.6 1-5.6 3.8v46.4c0 11.2 3.6 15.8 14 15.8a36.59 36.59 0 0 0 9.8-1.3v-9.5a26.19 26.19 0 0 1-5.8.8c-3.6 0-5.8-1.8-5.8-7.8V59.1h6c4 0 5.6-1 5.6-3.8v-5.8h-11.6Zm17.6 43.4c0 16.4 10.4 22.6 23.2 22.6 8 0 16.2-1.6 21-3.6V51.1a62.22 62.22 0 0 0-17.2-2.6c-16.8 0-27 11-27 27.4Zm12.8-1.2c0-11.6 5.8-16.6 13-16.6a26.3 26.3 0 0 1 6.2.7v28.9s-2.6 1.2-7.8 1.2c-8 0-11.4-5.4-11.4-14.2Zm44 22.8h12.4V68.3c0-6.8 1.8-9.2 6.6-9.2h.6c3.6 0 5.4-.6 5.4-3.8v-5.8h-7.6c-13.6 0-17.4 8.4-17.4 18.8Zm27.8-23.6c0 16.4 8 24.6 24.4 24.6a43.47 43.47 0 0 0 15.2-2.6v-9.4a43.59 43.59 0 0 1-13.6 2.4c-8.8 0-13.6-4.6-13.6-13.4h24.6c4 0 5.6-1 5.6-3.8v-1.8c0-12-6.4-21.4-20-21.4-14.4 0-22.6 11-22.6 25.4Zm22.2-16.2c5.2 0 8 3.6 8 9.6h-17.6c.8-6 4.4-9.6 9.6-9.6Zm28 6.2c0 16 19.5 11.6 19.5 20 0 3.2-3.1 5-7.9 5a40.07 40.07 0 0 1-10.3-1.4l-.2 10a48.7 48.7 0 0 0 9.9 1c12.8 0 21.3-6.2 21.3-15.8 0-15.6-19.7-12.4-19.7-20 0-3.2 2.8-4.8 7.2-4.8 1.6 0 3.2.1 4.4.1 2.8 0 5-.5 5-5.3v-3.4a56.4 56.4 0 0 0-8.8-.8c-13.6 0-20.4 7-20.4 15.4Z" style="fill: #0a28a3"></path>
+          <path style="fill: none" d="M0 0h400v130H0z"></path>
+        </svg>
+        <img class="sidebar-logo" src="assets/ministery_logo.png" alt="Ministery of infrastructure and water management">
+        <img class="sidebar-logo" src="assets/hkv_logo.png" alt="HKV Lijn in water">
+      </div>
+    </div>
+
+
+</div></div></nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Inhoudsopgave</h2>
+   
+  <ul>
+  <li><a href="#invloed-van-zeespiegelstijging" id="toc-invloed-van-zeespiegelstijging" class="nav-link active" data-scroll-target="#invloed-van-zeespiegelstijging"><span class="header-section-number">C.1</span> Invloed van zeespiegelstijging</a></li>
+  <li><a href="#lijst-met-gebruikte-afkortingen" id="toc-lijst-met-gebruikte-afkortingen" class="nav-link" data-scroll-target="#lijst-met-gebruikte-afkortingen"><span class="header-section-number">C.2</span> Lijst met gebruikte afkortingen</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./06_appendix_A.html">Bijlagen</a></li><li class="breadcrumb-item"><a href="./08_appendix_C.html"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Het gebruik van het Global Tide and Surge Model (GTSM) in de Zeespiegelmonitor en verdere ontwikkeling.</span></a></li></ol></nav><h1 class="title display-7"><span id="sec-gtsm-methodiek" class="quarto-section-identifier">Bijlage C — Het gebruik van het Global Tide and Surge Model (GTSM) in de Zeespiegelmonitor en verdere ontwikkeling.</span></h1></header>
+
+<header id="title-block-header">
+
+
+</header>
+
+
+<p>Een van de factoren die de zeespiegel beïnvloeden is de opzet door wind en luchtdruk (storm surge). Om de bijdrage hiervan te kwantificeren, is de gemiddelde jaarlijkse opzet berekend op basis van de door Deltares geproduceerde <a href="#acronyms_GTSM">Global Tide and Surge Model (GTSM)</a> dataset met <a href="#acronyms_ERA5">ECMWF ReAnalysis version 5 (ERA5)</a> forcing (van het <a href="#acronyms_ECMWF">European Centre for Medium-Range Weather Forecasts (ECMWF)</a>). Deze bevat uurlijkse mondiale waterstanden en opzet tijdreeksen voor de periode vanaf 1950 tot heden. De dataset is berekend met <a href="#acronyms_GTSM">GTSM</a>, een dieptegemiddeld mondiaal hydrodynamisch model dat getijden, windopzet en hun niet-lineaire interacties simuleert, aangestuurd door de <a href="#acronyms_ERA5">ERA5</a> atmosferische heranalyse. De windopzet wordt bepaald als het verschil tussen een gecombineerde opzet-getijdensimulatie en een simulatie met uitsluitend astronomisch getij en is als afzonderlijke variabele beschikbaar in de dataset. Meer informatie is beschikbaar in de documentatie van de <a href="https://doi.org/10.24381/cds.a6d42d60">GTSM-ERA5-dataset</a> en in <span class="citation" data-cites="Muis2023">(<a href="05_literatuur.html#ref-Muis2023" role="doc-biblioref">Muis e.a. 2023</a>)</span>, <span class="citation" data-cites="Aleksandrova2026">(<a href="05_literatuur.html#ref-Aleksandrova2026" role="doc-biblioref">Aleksandrova, Veenstra, en Muis 2025</a>)</span>.</p>
+<div id="fig-gtsm-workflow" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-gtsm-workflow-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="images/gtsm_workflow.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figuur&nbsp;C.1: Flowdiagram voor gebruik van GTSM opzet door wind en luchtdruk in de Zeespiegelmonitor."><img src="images/gtsm_workflow.png" class="img-fluid figure-img" style="width:80.0%"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-gtsm-workflow-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;C.1: Flowdiagram voor gebruik van GTSM opzet door wind en luchtdruk in de Zeespiegelmonitor.
+</figcaption>
+</figure>
+</div>
+<p>Modelresultaten voor windopzet uit <a href="#acronyms_GTSM">GTSM</a> runs worden geselecteerd per hoofdstation. Deze worden daarna gemiddeld per maand voor elk hoofdstation en opgeslagen voor later gebruik in de Zeespiegelmonitor (zie dit <a href="https://github.com/Deltares-research/sealevelmonitor/blob/reporting26_final/analysis/gtsm/get_monthly_means_surge.ipynb">rekendocument</a>). In de onderstaande figuur zijn, ter illustratie voor Hoek van Holland, de uurlijkse tijdreeks van de opzet in 2025 en de daaruit afgeleide maand- en jaargemiddelden weergegeven.</p>
+<div id="fig-windopzet-tijdreeks" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-windopzet-tijdreeks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="images/gtsm_monthly_means_surge_HOEKVHLD_2025_timeseries.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figuur&nbsp;C.2: Windopzet tijdreeks en maandgemiddelde windopzet voor 2025 voor Hoek van Holland"><img src="images/gtsm_monthly_means_surge_HOEKVHLD_2025_timeseries.png" class="img-fluid figure-img" style="width:80.0%"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-windopzet-tijdreeks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;C.2: Windopzet tijdreeks en maandgemiddelde windopzet voor 2025 voor Hoek van Holland
+</figcaption>
+</figure>
+</div>
+<p>De maandgemiddelden vertonen interjaarlijkse variaties, maar zijn in het algemeen hoger gedurende het winterseizoen. De onderstaande figuur toont de spreiding van de maandgemiddelden van de windopzet voor Hoek van Holland voor de periode 1950–2025.</p>
+<div id="fig-windopzet-maandgemiddelden" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-windopzet-maandgemiddelden-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="images/gtsm_monthly_means_surge_HOEKVHLD.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figuur&nbsp;C.3: Maandgemiddelde windopzet voor alle jaren over de periode 1950 - 2025 voor Hoek van Holland."><img src="images/gtsm_monthly_means_surge_HOEKVHLD.png" class="img-fluid figure-img" style="width:80.0%"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-windopzet-maandgemiddelden-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;C.3: Maandgemiddelde windopzet voor alle jaren over de periode 1950 - 2025 voor Hoek van Holland.
+</figcaption>
+</figure>
+</div>
+<p>De gemiddelde jaarlijkse windopzet varieert tussen locaties en individuele meetstations, afhankelijk van de weersomstandigheden in een bepaald jaar en de blootstelling van de getijdestationlocatie aan wind- en storminvloeden. De onderstaande figuur toont de tijdreeks van de jaarlijkse gemiddelde windopzet voor de hoofdstations.</p>
+<div id="fig-surge-all-stations" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-surge-all-stations-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="images/gtsm_annual_means_surge_all_stations.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figuur&nbsp;C.4: Jaargemiddelde windopzet voor 1950-2025 voor alle stations"><img src="images/gtsm_annual_means_surge_all_stations.png" class="img-fluid figure-img" style="width:80.0%"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-surge-all-stations-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;C.4: Jaargemiddelde windopzet voor 1950-2025 voor alle stations
+</figcaption>
+</figure>
+</div>
+<section id="invloed-van-zeespiegelstijging" class="level2" data-number="C.1">
+<h2 data-number="C.1" class="anchored" data-anchor-id="invloed-van-zeespiegelstijging"><span class="header-section-number">C.1</span> Invloed van zeespiegelstijging</h2>
+<p>De huidige versie van GTSM die gebruikt wordt voor berekening van windopzet voor de Zeespiegelmonitor wordt aangestuurd door stijginggetij, wind en luchtdruk, en het jaarlijkse gemiddelde zeespiegel met regionale variaties. De gemiddelde zeespiegel die is toegepast is afgeleid van zeespiegelprojecties in <a href="#acronyms_AR5">Fifth Assessment Report IPCC (AR5)</a> van <a href="#acronyms_IPCC">Intergovernmental Panel on Climate Change (IPCC)</a>. Deze wijken waarschijnlijk af van de daadwerkelijk waargenomen zeespiegelstijging. De bijdrage van zeespiegelstijging wordt bij de berekening van de windopzet grotendeels opgeheven doordat de windopzet wordt gedefinieerd als het verschil tussen de totale waterstand (getij, opzet door wind en luchtdruk, en gemiddelde zeespiegel) en een simulatie met uitsluitend getij. Wel kan zeespiegelstijging een geringe indirecte invloed hebben op de berekende windopzet, doordat veranderingen in de waterdiepte de hydrodynamische processen beïnvloeden. Het is daarom belangrijk om te weten of de gebruikte stijging invloed heeft op de berekende windopzet aan de Nederlandse kust. Dit is gecontroleerd door de GTSM-ERA5 modelopstelling voor 2023 te draaien, zodat modelresultaten zowel met als zonder zeespiegelstijging zijn te zien in dit <a href="https://github.com/VU-IVM/gtsm3-era5-nrt/blob/main/02_analysis_and_validation/p06_compare_SLR_effect_surge_mean.ipynb">rekendocument</a>. Uit de resultaten kan worden geconcludeerd:</p>
+<ul>
+<li>De zeespiegel in 2023, die in onze modelsimulaties is opgenomen, is ~0.1 m te opzichte van het referentie periode 1986-2005.</li>
+<li>Dit niveau van SLR heeft geen significant effect op de gemiddelde windopzet. Het verschil dat het model veroorzaakt is verwaarloosbaar (minder dan 1 mm).</li>
+<li>Op enkele locaties diep in de Waddenzee is er enig verschil in windopzet tussen de twee simulaties, maar dit zijn locaties in relatief afgesloten gebieden in ondiep water. Het verschil blijft beperkt tot enkele millimeters.</li>
+</ul>
+<div id="fig-windopzet-zss" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-windopzet-zss-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="images/GTSM_SLR_diff.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figuur&nbsp;C.5: Gemiddelde windopzet op de zeespiegel voor 2023 inclusief zeespiegelstijging zoals gedefinieerd in GTSM (linker figuur) en het verschil in windopzet tussen modelruns met en zonder zeespiegelstijging (rechter figuur)."><img src="images/GTSM_SLR_diff.png" class="img-fluid figure-img" style="width:80.0%"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-windopzet-zss-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;C.5: Gemiddelde windopzet op de zeespiegel voor 2023 inclusief zeespiegelstijging zoals gedefinieerd in GTSM (linker figuur) en het verschil in windopzet tussen modelruns met en zonder zeespiegelstijging (rechter figuur).
+</figcaption>
+</figure>
+</div>
+<p>Hieruit concluderen we dat de windopzet uit <a href="#acronyms_GTSM">GTSM</a> inclusief zeespiegelstijging, die we op dit moment gebruiken voor de Zeespiegelmonitor, niet wordt beïnvloed door de gebruikte zeespiegelprojectie.</p>
+</section>
+<section id="lijst-met-gebruikte-afkortingen" class="level2" data-number="C.2">
+<h2 data-number="C.2" class="anchored" data-anchor-id="lijst-met-gebruikte-afkortingen"><span class="header-section-number">C.2</span> Lijst met gebruikte afkortingen</h2>
+<dl>
+<dt><span id="acronyms_AR5">AR5</span></dt>
+<dd>
+Fifth Assessment Report IPCC
+</dd>
+<dt><span id="acronyms_ECMWF">ECMWF</span></dt>
+<dd>
+European Centre for Medium-Range Weather Forecasts
+</dd>
+<dt><span id="acronyms_ERA5">ERA5</span></dt>
+<dd>
+ECMWF ReAnalysis version 5
+</dd>
+<dt><span id="acronyms_GTSM">GTSM</span></dt>
+<dd>
+Global Tide and Surge Model
+</dd>
+<dt><span id="acronyms_IPCC">IPCC</span></dt>
+<dd>
+Intergovernmental Panel on Climate Change
+</dd>
+</dl>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-Aleksandrova2026" class="csl-entry" role="listitem">
+Aleksandrova, N., J. Veenstra, en S. Muis. 2025. <span>‘Global dataset of storm surges and extreme sea levels for 1950–2024 based on the ERA5 climate reanalysis’</span>. <em>Earth System Science Data Discussions</em> 2025: 1–22. <a href="https://doi.org/10.5194/essd-2025-471">https://doi.org/10.5194/essd-2025-471</a>.
+</div>
+<div id="ref-Muis2023" class="csl-entry" role="listitem">
+Muis, Sanne, Jeroen C. J. H. Aerts, José A. Á. Antolínez, Job C. Dullaart, Trang Minh Duong, Li Erikson, Rein J. Haarsma, e.a. 2023. <span>‘Global Projections of Storm Surges Using High-Resolution CMIP6 Climate Models’</span>. <em>Earth’s Future</em> 11 (9): e2023EF003479. https://doi.org/<a href="https://doi.org/10.1029/2023EF003479">https://doi.org/10.1029/2023EF003479</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Gekopieerd!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Gekopieerd!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./07_appendix_B.html" class="pagination-link" aria-label="Metingen van de zeespiegel">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Metingen van de zeespiegel</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./09_appendix_D.html" class="pagination-link" aria-label="Vragen over de Zeespiegelmonitor">
+        <span class="nav-page-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Vragen over de Zeespiegelmonitor</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Zeespiegelmonitor 2026</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>

@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nl" xml:lang="nl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>2&nbsp; Methodiek – Zeespiegelmonitor 2026</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./03_resultaten.html" rel="next">
+<link href="./01_inleiding.html" rel="prev">
+<link href="./assets/icon-deltares.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-7f90018ea2137fa0b44b512d8c33fdce.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Geen resultaten",
+    "search-matching-documents-text": "Gevonden documenten",
+    "search-copy-link-title": "Kopieer link om te zoeken",
+    "search-hide-matches-text": "Extra overeenkomsten verbergen",
+    "search-more-match-text": "meer overeenkomst in dit document",
+    "search-more-matches-text": "meer overeenkomsten in dit document",
+    "search-clear-button-title": "Wissen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuleren",
+    "search-submit-button-title": "Verzenden",
+    "search-label": "Zoeken"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="draft.css">
+<link rel="stylesheet" href="cover.css">
+</head>
+
+<body class="nav-sidebar floating nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    </a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Zeespiegelmonitor 2026</span>
+    </a>
+  </div>
+        <div class="quarto-navbar-tools tools-end">
+</div>
+          <div id="quarto-search" class="" title="Zoeken"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Schakel zijbalknavigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./02_methodiek.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Methodiek</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Schakel zijbalknavigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Zeespiegelmonitor 2026</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./005_samenvatting.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Samenvatting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_inleiding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Inleiding</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_methodiek.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Methodiek</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_resultaten.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Resultaten</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_discussie.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Discussie</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_literatuur.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Literatuur</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Bijlagen</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Schakel sectie">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_appendix_A.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Bodemdalingscomponenten</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_appendix_B.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Metingen van de zeespiegel</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_appendix_C.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Het gebruik van het Global Tide and Surge Model (GTSM) in de Zeespiegelmonitor en verdere ontwikkeling.</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_appendix_D.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Vragen over de Zeespiegelmonitor</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_appendix_E.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Variatie van de zeespiegel in de Waddenzee</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11_appendix_F.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">GNSS hoogtebepaling van de meetstations?</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+<div class="quarto-sidebar-footer"><div class="sidebar-footer-item">
+
+    <div class="sidebar-footer">
+      <p class="sidebar-footer__label">Author</p>
+      <p class="sidebar-footer__author">
+        Deltares, Ministery of Infrastructure and Water Management</p>
+      <div class="sidebar-footer__logos">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 400 130">
+          <path d="M86.5 63.9c0-22.4-12.6-31.6-33-31.6-6.4 0-12.6 0-15.8.2s-5.2.6-5.2 3.8v61.2a177.7 177.7 0 0 0 18.2 1c20.8 0 35.8-12.2 35.8-34.6Zm-13.4 1c0 14.4-8.8 23-21.2 23a42.74 42.74 0 0 1-6.8-.5V43s3.6-.3 7.6-.3c14.4 0 20.4 7.8 20.4 22.2Zm20.2 9c0 16.4 8 24.6 24.4 24.6a43.47 43.47 0 0 0 15.2-2.6v-9.4a43.59 43.59 0 0 1-13.6 2.4c-8.8 0-13.6-4.6-13.6-13.4h24.6c4 0 5.6-1 5.6-3.8v-1.8c0-12-6.4-21.4-20-21.4-14.4 0-22.6 11-22.6 25.4Zm22.2-16.2c5.2 0 8 3.6 8 9.6h-17.6c.8-6 4.4-9.6 9.6-9.6Zm42-25.2h-6.8c-4 0-5.6 1-5.6 3.8v46.4c0 11.2 3.4 15.8 12.6 15.8a28.39 28.39 0 0 0 8.2-1.3v-9.1a18.68 18.68 0 0 1-4.2.6c-2.5 0-4.2-1.2-4.2-6.4Zm28.4 0h-6.6c-4 0-5.6 1-5.6 3.8v46.4c0 11.2 3.6 15.8 14 15.8a36.59 36.59 0 0 0 9.8-1.3v-9.5a26.19 26.19 0 0 1-5.8.8c-3.6 0-5.8-1.8-5.8-7.8V59.1h6c4 0 5.6-1 5.6-3.8v-5.8h-11.6Zm17.6 43.4c0 16.4 10.4 22.6 23.2 22.6 8 0 16.2-1.6 21-3.6V51.1a62.22 62.22 0 0 0-17.2-2.6c-16.8 0-27 11-27 27.4Zm12.8-1.2c0-11.6 5.8-16.6 13-16.6a26.3 26.3 0 0 1 6.2.7v28.9s-2.6 1.2-7.8 1.2c-8 0-11.4-5.4-11.4-14.2Zm44 22.8h12.4V68.3c0-6.8 1.8-9.2 6.6-9.2h.6c3.6 0 5.4-.6 5.4-3.8v-5.8h-7.6c-13.6 0-17.4 8.4-17.4 18.8Zm27.8-23.6c0 16.4 8 24.6 24.4 24.6a43.47 43.47 0 0 0 15.2-2.6v-9.4a43.59 43.59 0 0 1-13.6 2.4c-8.8 0-13.6-4.6-13.6-13.4h24.6c4 0 5.6-1 5.6-3.8v-1.8c0-12-6.4-21.4-20-21.4-14.4 0-22.6 11-22.6 25.4Zm22.2-16.2c5.2 0 8 3.6 8 9.6h-17.6c.8-6 4.4-9.6 9.6-9.6Zm28 6.2c0 16 19.5 11.6 19.5 20 0 3.2-3.1 5-7.9 5a40.07 40.07 0 0 1-10.3-1.4l-.2 10a48.7 48.7 0 0 0 9.9 1c12.8 0 21.3-6.2 21.3-15.8 0-15.6-19.7-12.4-19.7-20 0-3.2 2.8-4.8 7.2-4.8 1.6 0 3.2.1 4.4.1 2.8 0 5-.5 5-5.3v-3.4a56.4 56.4 0 0 0-8.8-.8c-13.6 0-20.4 7-20.4 15.4Z" style="fill: #0a28a3"></path>
+          <path style="fill: none" d="M0 0h400v130H0z"></path>
+        </svg>
+        <img class="sidebar-logo" src="assets/ministery_logo.png" alt="Ministery of infrastructure and water management">
+        <img class="sidebar-logo" src="assets/hkv_logo.png" alt="HKV Lijn in water">
+      </div>
+    </div>
+
+
+</div></div></nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Inhoudsopgave</h2>
+   
+  <ul>
+  <li><a href="#bronnen" id="toc-bronnen" class="nav-link active" data-scroll-target="#bronnen"><span class="header-section-number">2.1</span> Meetgegevens</a>
+  <ul class="collapse">
+  <li><a href="#hoofdstations" id="toc-hoofdstations" class="nav-link" data-scroll-target="#hoofdstations"><span class="header-section-number">2.1.1</span> Hoofdstations</a></li>
+  <li><a href="#sec-metingen-en-recente-correcties" id="toc-sec-metingen-en-recente-correcties" class="nav-link" data-scroll-target="#sec-metingen-en-recente-correcties"><span class="header-section-number">2.1.2</span> Recente correcties van de meetgegevens</a></li>
+  </ul></li>
+  <li><a href="#bepalen-van-de-zeespiegelstijging" id="toc-bepalen-van-de-zeespiegelstijging" class="nav-link" data-scroll-target="#bepalen-van-de-zeespiegelstijging"><span class="header-section-number">2.2</span> Bepalen van de zeespiegelstijging</a>
+  <ul class="collapse">
+  <li><a href="#sec-afwegingen" id="toc-sec-afwegingen" class="nav-link" data-scroll-target="#sec-afwegingen"><span class="header-section-number">2.2.1</span> Afwegingen</a></li>
+  <li><a href="#methode" id="toc-methode" class="nav-link" data-scroll-target="#methode"><span class="header-section-number">2.2.2</span> Methode</a></li>
+  <li><a href="#sec-modelkeuze" id="toc-sec-modelkeuze" class="nav-link" data-scroll-target="#sec-modelkeuze"><span class="header-section-number">2.2.3</span> Meegenomen termen</a></li>
+  <li><a href="#sec-versnelling-methods" id="toc-sec-versnelling-methods" class="nav-link" data-scroll-target="#sec-versnelling-methods"><span class="header-section-number">2.2.4</span> Modelvarianten</a></li>
+  <li><a href="#sec-windopzet" id="toc-sec-windopzet" class="nav-link" data-scroll-target="#sec-windopzet"><span class="header-section-number">2.2.5</span> Windopzet</a></li>
+  <li><a href="#sec-getij" id="toc-sec-getij" class="nav-link" data-scroll-target="#sec-getij"><span class="header-section-number">2.2.6</span> Getij</a></li>
+  <li><a href="#volledige-vergelijking" id="toc-volledige-vergelijking" class="nav-link" data-scroll-target="#volledige-vergelijking"><span class="header-section-number">2.2.7</span> Volledige vergelijking</a></li>
+  </ul></li>
+  <li><a href="#sec-altimetrie" id="toc-sec-altimetrie" class="nav-link" data-scroll-target="#sec-altimetrie"><span class="header-section-number">2.3</span> Metingen van het zeeniveau met satellieten (altimetrie)</a>
+  <ul class="collapse">
+  <li><a href="#beschikbare-satellieten-en-metingen" id="toc-beschikbare-satellieten-en-metingen" class="nav-link" data-scroll-target="#beschikbare-satellieten-en-metingen"><span class="header-section-number">2.3.1</span> Beschikbare satellieten en metingen</a></li>
+  <li><a href="#verwachting-voor-de-toekomst-en-toepassing-voor-zeespiegelmonitor" id="toc-verwachting-voor-de-toekomst-en-toepassing-voor-zeespiegelmonitor" class="nav-link" data-scroll-target="#verwachting-voor-de-toekomst-en-toepassing-voor-zeespiegelmonitor"><span class="header-section-number">2.3.2</span> Verwachting voor de toekomst en toepassing voor zeespiegelmonitor</a></li>
+  </ul></li>
+  <li><a href="#sec-budget-methode" id="toc-sec-budget-methode" class="nav-link" data-scroll-target="#sec-budget-methode"><span class="header-section-number">2.4</span> Zeespiegelcomponenten</a></li>
+  <li><a href="#lijst-met-gebruikte-afkortingen" id="toc-lijst-met-gebruikte-afkortingen" class="nav-link" data-scroll-target="#lijst-met-gebruikte-afkortingen"><span class="header-section-number">2.5</span> Lijst met gebruikte afkortingen</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7"><span id="sec-methodiek" class="quarto-section-identifier"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Methodiek</span></span></h1></header>
+
+<header id="title-block-header">
+
+
+</header>
+
+
+<p>In <a href="01_inleiding.html" class="quarto-xref"><span>Hoofdstuk 1</span></a> wordt uitgelegd dat inzicht in de ‘huidige zeespiegel’ nodig is, onder andere om de suppletiebehoefte te bepalen. Huidig is in de context van deze toepassing eigenlijk geen tijdspunt, maar een tijdspanne. Het gaat niet alleen om de zeespiegel vandaag, maar ook om de relatieve zeespiegelstijging over de afgelopen periode. In dit hoofdstuk wordt beschreven welke gegevens gebruikt zijn, en welke keuzes er gemaakt zijn om tot de huidige zeespiegelstand en -stijging te komen.</p>
+<section id="bronnen" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="bronnen"><span class="header-section-number">2.1</span> Meetgegevens</h2>
+<p>De gegevens die gebruikt worden in deze studie zijn gemeten met zogenaamde getijdemeetstations. Deze liggen op verschillende plekken langs de kust. In deze stations wordt de waterhoogte geautomatiseerd gemeten. In de <a href="07_appendix_B.html" class="quarto-xref"><span>Bijlage B</span></a> wordt via een infographic uitgebreid uitgelegd hoe de metingen precies tot stand komen.</p>
+<section id="hoofdstations" class="level3" data-number="2.1.1">
+<h3 data-number="2.1.1" class="anchored" data-anchor-id="hoofdstations"><span class="header-section-number">2.1.1</span> Hoofdstations</h3>
+<p>De Zeespiegelmonitor gebruikt we gegevens van de 6 hoofdgetijdestations Vlissingen, Hoek van Holland, IJmuiden, Den Helder, Harlingen en Delfzijl. Deze kuststations leveren sinds 1890, toen het <a href="#acronyms_NAP">Normaal Amsterdams Peil (NAP)</a> overal was doorgevoerd, voldoende betrouwbare metingen. Rijkswaterstaat draagt zorg voor de aanlevering van deze gegevens aan de <a href="#acronyms_PSMSL">Permanent Service for Mean Sea Level (PSMSL)</a> <a href="https://psmsl.org/data/">database</a>.</p>
+<div id="fig-station-map" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-station-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="documents\losse_figuren\kaart_hoofdgetijdenstations.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figuur&nbsp;2.1: Locatie van de zes hoofdstations"><img src="documents\losse_figuren\kaart_hoofdgetijdenstations.png" class="img-fluid figure-img" style="width:60.0%"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-station-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;2.1: Locatie van de zes hoofdstations
+</figcaption>
+</figure>
+</div>
+<p>Het is bekend dat sommige grote ingrepen zoals de Afsluitdijk en Deltawerken invloed hebben op de metingen <span class="citation" data-cites="Becker2009">(zie bijvoorbeeld <a href="05_literatuur.html#ref-Becker2009" role="doc-biblioref">Becker e.a. 2009</a>)</span>. Op dit moment ontbreekt de kennis om hier op een kwantitatieve manier voor te corrigeren. We nemen aan dat dit beperkt doorwerkt in het eindresultaat omdat wordt gerekend met het gemiddelde van de hoofdstations.</p>
+<p>Sinds de vorige Zeespiegelmonitor is geconcludeerd dat de waarden bij Station Delfzijl te onzeker zijn doordat de verticale positie de laatste 10-15 jaar niet correct is doorgevoerd <span class="citation" data-cites="Honingh2021">(<a href="05_literatuur.html#ref-Honingh2021" role="doc-biblioref">Honingh, Leenders, en Strijker 2021</a>)</span>. Rijkswaterstaat heeft begin 2022 geconstateerd dat een inhaalslag nodig is voor de verticale correctie van de waterstandsmetingen bij Delfzijl. Deze correctie is bij het schrijven van dit rapport wel berekend maar nog niet via de gebruikelijk werkwijze in de databases (<a href="#acronyms_WADAR">Water Data Archief (RWS) (WADAR)</a>, <a href="#acronyms_PSMSL">PSMSL</a>) gepubliceerd. Daarom is de zeespiegelstand en -stijging op basis van het gemiddelde van alleen de 5 andere hoofdstations berekend.</p>
+<p>De Zeespiegelmonitor gebruikt jaargemiddelde zeespiegelstanden die beschikbaar zijn in <a href="#acronyms_PSMSL">PSMSL</a>. Deze gegevens worden door <a href="#acronyms_RWS">Rijkswaterstaat (RWS)</a> jaarlijks aan <a href="#acronyms_PSMSL">PSMSL</a> geleverd. Voorafgaand aan de berekening van gemiddelden worden de meetgegevens gecontroleerd, en waar nodig aangevuld of gecorrigeerd. Dit staat uitgebreid beschreven in <span class="citation" data-cites="Honingh2021">(<a href="05_literatuur.html#ref-Honingh2021" role="doc-biblioref">Honingh, Leenders, en Strijker 2021</a>)</span>.</p>
+</section>
+<section id="sec-metingen-en-recente-correcties" class="level3" data-number="2.1.2">
+<h3 data-number="2.1.2" class="anchored" data-anchor-id="sec-metingen-en-recente-correcties"><span class="header-section-number">2.1.2</span> Recente correcties van de meetgegevens</h3>
+<p>Recent heeft een extra controle en correctie plaatsgevonden voor de jaargemiddelde getijdemetingen die jaarlijks door <a href="#acronyms_RWS">RWS</a> aan <a href="#acronyms_PSMSL">PSMSL</a> worden geleverd. Dit heeft geresulteerd in de volgende twee herberekeningen:</p>
+<ol type="1">
+<li>herberekening van gemiddelden op basis van 10-minutenreeksen (dit werd tot nu toe gedaan op basis van uurlijke reeksen)</li>
+<li>Herberekening van <a href="#acronyms_NAP">NAP</a> referentiewaarden voor station Delfzijl</li>
+</ol>
+<p>De gecorrigeerde maand- en jaargemiddelden zijn op het moment van schrijven nog niet aangeleverd aan <a href="#acronyms_PSMSL">PSMSL</a>. De verwachting is dat het effect van herberekening van gemiddelden (1) zeer klein zal zijn. De aanpassing voor Delfzijl (2) zorgt er hopelijk voor dat dit station weer meegenomen kan worden in de reguliere analyse.</p>
+</section>
+</section>
+<section id="bepalen-van-de-zeespiegelstijging" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="bepalen-van-de-zeespiegelstijging"><span class="header-section-number">2.2</span> Bepalen van de zeespiegelstijging</h2>
+<p>De huidige zeespiegel en zeespiegelstijging wordt berekend middels een aantal stappen. Eerst wordt de invloed van windopzet en getij op de langjarige trend zo veel mogelijk te verwijderd. Daarna wordt een statistisch model gebruikt om de langjarige trend te berekenen. Hiervoor moeten afwegingen worden gemaakt die hieronder worden beschreven zijn.</p>
+<section id="sec-afwegingen" class="level3" data-number="2.2.1">
+<h3 data-number="2.2.1" class="anchored" data-anchor-id="sec-afwegingen"><span class="header-section-number">2.2.1</span> Afwegingen</h3>
+<p>Deze paragraaf geeft een overzicht van de belangrijkste afwegingen met betrekking tot de keuze van een voorkeursmodel en de bijbehorende onderbouwing. Het belangrijkste uitgangspunt is het gebruik in het bepalen van de suppletiebehoefte.</p>
+<p><strong>Stabiliteit</strong> - de gebruikte methodiek moet niet te veel van jaar tot jaar variëren;</p>
+<p><strong>Spaarzaamheid</strong> - de eenvoudigste van twee ongeveer even plausibele verklaringen voor hetzelfde fenomeen heeft de voorkeur (parcimonie);</p>
+<p><strong>Robuustheid</strong> - de trend moet niet te veel afhangen van modelkeuzes;</p>
+<p><strong>Voorspelkracht</strong> - de toepassing van het model in het verleden moet een goede hindcast opleveren voor een voorspelhorizon die vergelijkbaar is met de lengte van de gewenste periode (10-15 jaar);</p>
+<p><strong>Behoudend</strong> - de methode moet temporeel aansluiten oftewel over de gehele periode met metingen toepasbaar zijn zonder onderbreking of verspringing;</p>
+<p><strong>Generaliseerbaarheid</strong> - de methode moet ook toepasbaar zijn op getijdestations buiten Nederland;</p>
+<p><strong>Power</strong> - de methode moet, als er een verandering is, dat snel detecteren;</p>
+<p><strong>Fysisch verklaarbaar</strong> - de gekozen formulering moet verklaarbaar zijn vanuit fysisch oogpunt.</p>
+</section>
+<section id="methode" class="level3" data-number="2.2.2">
+<h3 data-number="2.2.2" class="anchored" data-anchor-id="methode"><span class="header-section-number">2.2.2</span> Methode</h3>
+<p>Dit onderzoek gebruikt een <a href="#acronyms_GLM">Generalized Linear Model (GLM)</a>, een gegeneralizeerde vorm van een lineair regressiemodel. Dit kan de variatie goed verklaren <span class="citation" data-cites="Watson2016">(<a href="05_literatuur.html#ref-Watson2016" role="doc-biblioref">Watson 2016</a>)</span> en houdt er rekening mee dat de zeespiegelstijging over de tijd kan veranderen, wat gebeurt als de zeespiegelwereldwijd versneld stijgt.</p>
+</section>
+<section id="sec-modelkeuze" class="level3" data-number="2.2.3">
+<h3 data-number="2.2.3" class="anchored" data-anchor-id="sec-modelkeuze"><span class="header-section-number">2.2.3</span> Meegenomen termen</h3>
+<p>De methode bouwt verder op de aanpak zoals beschreven in <span class="citation" data-cites="Baart2015">F. Baart e.a. (<a href="05_literatuur.html#ref-Baart2015" role="doc-biblioref">2015</a>)</span>. De variatie in de zeespiegel wordt in een aantal componenten uitgesplitst. Het uitsplitsen van de variatie van jaargemiddelde zeespiegel wordt gedaan met behulp van een <a href="#acronyms_GLM">GLM</a>. In deze sectie beschrijven we welke termen in dit model meegenomen worden en waarom. In eenvoudige vorm wordt de waterstand (<span class="math inline">\(h_t\)</span>) beschreven als de volgende vergelijking:</p>
+<p><span id="eq-trend"><span class="math display">\[
+\begin{aligned}
+h_t &amp;= constante\\
+&amp;\quad + trend\\
+&amp;\quad + versnelling\\
+&amp;\quad + getij\\
+&amp;\quad + windopzet\\
+&amp;\quad + residu
+\end{aligned}
+\tag{2.1}\]</span></span></p>
+<p>De versnellingsterm (<span class="math inline">\(versnelling\)</span>) kan verschillende vormen aannemen (inclusief nul) en wordt later ingevuld (zie sectie <a href="#sec-versnelling-methods" class="quarto-xref"><span>Paragraaf 2.2.4</span></a>. In <a href="#eq-gedetailleerd" class="quarto-xref">Vergelijking&nbsp;<span>2.3</span></a> is de gedetailleerde wiskundige vergelijking van het regressiemodel voor de zeewaterstand opgenomen.</p>
+</section>
+<section id="sec-versnelling-methods" class="level3" data-number="2.2.4">
+<h3 data-number="2.2.4" class="anchored" data-anchor-id="sec-versnelling-methods"><span class="header-section-number">2.2.4</span> Modelvarianten</h3>
+<p>In de vorige Zeespiegelmonitor is geconstateerd dat een versnellingsterm noodzakelijk is voor de correcte beschrijving van de gemiddelde zeespiegelstijging langs de Nederlandse kust. Om de stijging en eventuele versnelling van de zeespiegel te beschrijven zijn er in de literatuur verschillende varianten in omloop. Deze worden hieronder schematisch weergegeven en beschreven, in dienst van het zinvol interpreteren van de gegevens, gegeven eerdergenoemde afwegingen (<a href="#sec-afwegingen" class="quarto-xref"><span>Paragraaf 2.2.1</span></a>).</p>
+<div id="fig-modelvarianten" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-modelvarianten-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="images/accelerations-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figuur&nbsp;2.2: Verschillende modelvarianten om een al dan niet veranderende zeespiegelstijging te beschrijven."><img src="images/accelerations-2.png" class="img-fluid figure-img" style="width:80.0%"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-modelvarianten-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;2.2: Verschillende modelvarianten om een al dan niet veranderende zeespiegelstijging te beschrijven.
+</figcaption>
+</figure>
+</div>
+<ol type="1">
+<li><p>Een <em>lineair</em> model gaat ervan uit dat er geen versnelling is. Deze methode wordt toegepast door NOAA voor <a href="https://tidesandcurrents.noaa.gov/sltrends/mslUSTrendsTable.html">historische reeksen</a>. Het spaarzaamheidsprincipe maakt dit voorkeursmodel, totdat ze verworpen wordt.</p></li>
+<li><p>De <em>gebroken lineaire</em> methode gaat ervan uit dat de metingen van de zeespiegel binnen korte tijd een afbuiging vertonen naar een hogere zeespiegelstijging. Zo’n versnelling kan optreden als een belangrijke factor binnen korte tijd blijvend gaat bijdragen aan de zeespiegelstijging, zoals het afsmelten van gletsjers door hogere lucht- of zeetemperaturen. Ook als het mechanisme onduidelijk is, kan het zijn dat dit model de gegevens het beste beschrijft. Vanuit statistisch oogpunt is 1993 lang het optimale breekpunt geweest <span class="citation" data-cites="Baart2019">(paragraaf 6.3 in <a href="05_literatuur.html#ref-Baart2019" role="doc-biblioref">Fedor Baart e.a. 2019</a>)</span>. Sinds de metingen van 2024 is het statistisch optimale breekpunt iets verschoven in de tijd (zie ook <a href="https://github.com/Deltares-research/sealevelmonitor/blob/reporting26_final/analysis/sealevelmonitor/breakpoints_analyse.md">dit rekendocument</a>). Vanwege stabiliteit van de methode blijft 1993 vooralsnog het breekpunt (zie ook <a href="04_discussie.html#sec-onzekerheid-door-modelkeuze" class="quarto-xref"><span>Paragraaf 4.4</span></a>).</p>
+<p>In de praktijk wordt deze variant ook gebruikt om een aparte trend uit te rekenen voor het satelliettijdperk. Sinds 1993 (na de lancering van de <a href="https://eospso.nasa.gov/missions/topexposeidon">TOPEX/Poseidon</a> satelliet) wordt de zeespiegel ook met satellieten gemeten. De satellietmetingen laten een hogere zeespiegelstijging zien dan de gemeten waterstanden in het getijstationtijdperk (‘tide gauge era’). Hierbij wordt de periode na 1993 vaak genoemd als de start van de versnelde zeespiegel <span class="citation" data-cites="Stocker2013">(bijvoorbeeld <a href="05_literatuur.html#ref-Stocker2013" role="doc-biblioref">Stocker e.a. 2013</a>)</span>. Om goede vergelijkingen te maken is het nodig om ook voor deze periode een trend te bepalen.</p></li>
+<li><p>Het <em>gebroken kwadratische</em> model gaat er van uit dat de zeespiegel in de jaren 60 van de vorige eeuw ging versnellen door verhoogde uitstoot van broeikasgassen na de tweede wereldoorlog (<span class="citation" data-cites="Slangen2016">Slangen e.a. (<a href="05_literatuur.html#ref-Slangen2016" role="doc-biblioref">2016</a>)</span>, <span class="citation" data-cites="Dangendorf2019">Dangendorf e.a. (<a href="05_literatuur.html#ref-Dangendorf2019" role="doc-biblioref">2019</a>)</span>). Met een geavanceerd statische methode is dit ook gevonden door <span class="citation" data-cites="Keizer2022">Keizer e.a. (<a href="05_literatuur.html#ref-Keizer2022" role="doc-biblioref">2022</a>)</span>. De Zeespiegelmonitor neemt vóór 1960 een lineaire toename aan. De versnelling vanaf 1960 wordt berekend als een extra (bovenop het lineaire deel) kwadratische toename van de zeespiegel in de tijd (dus een constante toename van de snelheid. Dit gebroken trendmodel wordt weergegeven in <a href="#eq-brokenquadratic" class="quarto-xref">Vergelijking&nbsp;<span>2.5</span></a>.</p></li>
+</ol>
+<p>Andere modellen uit de literatuur, die niet gebruikt worden voor de Zeespiegelmonitor, zijn:</p>
+<ol start="4" type="1">
+<li>Het <em>kwadratische</em> model (vanaf het begin van de metingen). Dit is de gebruikelijke <span class="citation" data-cites="Jevrejeva2014 Church2011">(<a href="05_literatuur.html#ref-Jevrejeva2014" role="doc-biblioref">Jevrejeva e.a. 2014</a>; <a href="05_literatuur.html#ref-Church2011" role="doc-biblioref">Church en White 2011</a>)</span> en formele manier om de versnelling mee te nemen. De methode bevat naast een parameter voor de lineaire trend in de zeespiegelstijging een extra parameter voor de versnelling in de zeespiegelstijging (zie <a href="#eq-trend" class="quarto-xref">Vergelijking&nbsp;<span>2.1</span></a>). Op de significantie van deze parameter wordt statistisch getoetst. Het nadeel van deze methode is dat het gevoelig is voor het startpunt van de tijdserie. Om die reden wordt deze methodiek niet meer gebruikt voor de Zeespiegelmonitor, maar is overgestapt op het gebroken kwadratische model (zie hierboven).</li>
+<li>Een <em>discontinue lineair</em> model berekent trends over aparte perioden waarbij het intercept niet aansluit op de vorige periode. Dit is bijvoorbeeld gebruikt in het <a href="https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9/"><span class="math inline">\(6^e\)</span> IPCC rapport</a>. Hierbij worden trends over verschillende perioden apart uitgerekend.</li>
+<li><em>Lokaal polynoom</em> is een methode met meer vrijheidsgraden en wat exploratiever van aard. De parameters worden gebaseerd op “expert judgement” en “trial en error” <span class="citation" data-cites="Cleveland1996">(<a href="05_literatuur.html#ref-Cleveland1996" role="doc-biblioref">Cleveland en Loader 1996</a>)</span>. Het voordeel van deze methode is dat deze de mogelijkheid open laat van een meer variërende trend over tijd. Het nadeel is dat deze methode door het grotere aantal vrijheidsgraden kan “wapperen”, vooral aan het uiteinde. Dat wil zeggen dat de trend aan het eind van de reeks, met nieuwe data, snel van richtingscoefficient kan veranderen. Een methode die hier op lijkt is <a href="#acronyms_GAM">Generalized Additive Model (GAM)</a>, waarbij een “smoothing term” wordt toegepast om een vloeiende lijn door de meetpunten te passen.</li>
+</ol>
+<p>De opgave is om met de grootst mogelijke waarschijnlijkheid de huidige zeespiegelstijging correct te beschrijven en tegelijkertijd vast te houden aan de uitgangspunten in <a href="#sec-afwegingen" class="quarto-xref"><span>Paragraaf 2.2.1</span></a>. De uiteindelijke modelkeuze (welk van de twee versnellingsmodellen is beter dan het simpelste, dus lineaire, model) vindt plaats op twee criteria. Er moet sprake zijn van een significante acceleratie of deceleratie en er moet sprake zijn van een beter model. Dat laatste wordt vastgesteld met behulp van het <a href="#acronyms_AIC">Akaike Informatie Criterium, (een maat voor de goodness-of-fit van een model) (AIC)</a> <span class="citation" data-cites="Visser2015">(<a href="05_literatuur.html#ref-Visser2015" role="doc-biblioref">Visser, Dangendorf, en Petersen 2015</a>)</span>. Dit maakt een afweging tussen de complexiteit en de toegevoegde waarde, op basis van de statistische eigenschappen van de verschillende modellen. Het doet geen uitspraak over de juistheid van onderliggende fysische processen.</p>
+</section>
+<section id="sec-windopzet" class="level3" data-number="2.2.5">
+<h3 data-number="2.2.5" class="anchored" data-anchor-id="sec-windopzet"><span class="header-section-number">2.2.5</span> Windopzet</h3>
+<p>De opzet door wind en luchtdruk (hierna “windopzet” genoemd) beïnvloedt de stand van de zeespiegel. Om die bijdrage te kwantificeren, is de gemiddelde jaarlijkse windopzet berekend met de door Deltares geproduceerde dataset, op basis van <a href="#acronyms_GTSM">Global Tide and Surge Model (GTSM)</a>, een mondiaal dieptegemiddeld hydrodynamisch model dat getijden, windopzet en hun niet-lineaire interacties simuleert. Deze dataset bevat uurlijkse mondiale waterstanden en windopzet tijdreeksen voor de periode vanaf 1950 tot heden. De dataset is berekend door <a href="#acronyms_GTSM">GTSM</a> te forceren met de <a href="#acronyms_ERA5">ECMWF ReAnalysis version 5 (ERA5)</a> atmosferische heranalyse van het <a href="#acronyms_ECMWF">European Centre for Medium-Range Weather Forecasts (ECMWF)</a>. De windopzet wordt bepaald als het verschil tussen een gecombineerde windopzet-getijdensimulatie en een simulatie met uitsluitend astronomisch getij en is als afzonderlijke variabele beschikbaar in de dataset. Meer informatie is beschikbaar in de documentatie van de <a href="https://doi.org/10.24381/cds.a6d42d60">GTSM-ERA5-dataset</a> en in <span class="citation" data-cites="Muis2023">(<a href="05_literatuur.html#ref-Muis2023" role="doc-biblioref">Muis e.a. 2023</a>)</span>, <span class="citation" data-cites="Aleksandrova2026">(<a href="05_literatuur.html#ref-Aleksandrova2026" role="doc-biblioref">Aleksandrova, Veenstra, en Muis 2025</a>)</span>.</p>
+<p>Voor details over de berekeningen van windopzet met het <a href="#acronyms_GTSM">GTSM</a> verwijzen we naar <a href="08_appendix_C.html" class="quarto-xref"><span>Bijlage C</span></a></p>
+<p>In de Zeespiegelmonitor analyse wordt de correctie voor windopzet als volgt berekend (zee ook het stroomschema in <a href="08_appendix_C.html#fig-gtsm-workflow" class="quarto-xref">Figuur&nbsp;<span>C.1</span></a>):</p>
+<ul>
+<li>GTSM berekend maandgemiddelde windopzet voor elk station;</li>
+<li>Daaruit worden jaargemiddelde windopzet voor elk station berekend;</li>
+<li>De jaargemiddelde windopzet wordt getransformeerd tot een jaarlijkse afwijking (opzetanomalie) van het langjarig gemiddelde over de hele tijdreeks;</li>
+<li>De opzetanomalie per jaar en per station wordt daana afgetrokken van de zeespiegelhoogte om tot de voor windopzet gecorrigeerde zeespiegel te komen. Deze laatste waarde wordt gebruikt voor het statistische model.</li>
+</ul>
+<p>Voor het gemiddelde over Nederland worden de gecorrigeerde zeespiegelwaarden gemiddeld over de stations. De eerder genoemde <a href="#eq-trend" class="quarto-xref">Vergelijking&nbsp;<span>2.1</span></a> wordt met deze methodiek:</p>
+<p><span id="eq-trend2"><span class="math display">\[h_t - windopzetanomalie = constante + trend + versnelling + getij + residu \tag{2.2}\]</span></span></p>
+<p>Waarbij <span class="math inline">\(h_t - windopzetanomalie\)</span> dan de voor windopzet gecorrigeerde zeespiegel is.</p>
+</section>
+<section id="sec-getij" class="level3" data-number="2.2.6">
+<h3 data-number="2.2.6" class="anchored" data-anchor-id="sec-getij"><span class="header-section-number">2.2.6</span> Getij</h3>
+<p>Naast windopzet zorgt ook het getij, met name de nodale cyclus, voor een variatie in de zeespiegel over de jaren <span class="citation" data-cites="Woodworth2012">Fedor Baart, van Koningsveld, en Stive (<a href="05_literatuur.html#ref-Baart2012f" role="doc-biblioref">2012</a>)</span>. Dit “nodaal getij” vertoont een wereldwijde “slingering” in waterhoogte van enkele centimeters met een periode van ongeveer 18.6 jaar, veroorzaakt door de schommeling van het vlak waarin de maan rond de aarde draait ten opzichte van de aardse evenaar. Daarom wordt de variatie door de nodale cyclus meegenomen als gelineariseerde amplitude en fase, in de vorm van een u en v component.</p>
+<p>Er zijn ook andere manieren om het effect van het langjarig getij mee te nemen. Bijvoorbeeld door het equilibrium getij <span class="citation" data-cites="Baart2012e">(<a href="05_literatuur.html#ref-Baart2012e" role="doc-biblioref">Fedor Baart e.a. 2012</a>)</span> op te leggen of om het te berekenen met bijvoorbeeld <a href="#acronyms_GTSM">GTSM</a>. Het equilibrium getij is het getij dat zou optreden zonder invloed van land of ondiepte op de propagatie van de getijgolf. In Nederland en op veel andere plaatsen is de amplitude en fase van het in de regressie meegenomen nodaal getij niet hetzelfde als het equilibrium getij. Er is lange tijd discussie geweest over welk getij het meest geschikt is om mee te rekenen in langjarige analyses (<span class="citation" data-cites="Woodworth2012">Woodworth (<a href="05_literatuur.html#ref-Woodworth2012" role="doc-biblioref">2012</a>)</span>; <span class="citation" data-cites="Baart2012e">Fedor Baart e.a. (<a href="05_literatuur.html#ref-Baart2012e" role="doc-biblioref">2012</a>)</span>). Recent is aangetoond dat het waargenomen nodaal getij aan de Nederlandse kust verklaarbaar beïnvloed wordt door modulatie van de M2 getijgolf in de Noordzee <span class="citation" data-cites="Bult2024">(<a href="05_literatuur.html#ref-Bult2024" role="doc-biblioref">Bult e.a. 2024</a>)</span>. Dit brengt de twee denkbeelden dichter bij elkaar. Het lijkt er op dat de in de regressie geschatte nodale cyclus vrij nauwkeurig beantwoordt aan het beeld van een gemoduleerd M2 getij. Hiermee vervalt voorlopig de behoefte om het nodaal getij op een andere, meer onafhankelijke manier mee te nemen in de analyse.</p>
+</section>
+<section id="volledige-vergelijking" class="level3" data-number="2.2.7">
+<h3 data-number="2.2.7" class="anchored" data-anchor-id="volledige-vergelijking"><span class="header-section-number">2.2.7</span> Volledige vergelijking</h3>
+<p>De volledige vergelijking wordt zodoende</p>
+<p><span id="eq-gedetailleerd"><span class="math display">\[
+\begin{aligned}
+h_t  &amp;= \beta_{constante}\\
+&amp;\quad + windopzetanomalie \\
+&amp;\quad + \beta_{trend} t\\
+&amp;\quad + versnelling \\
+&amp;\quad + \beta_{nodal\_u}
+\cos\left(\frac{2\pi t}{18.613}\right)
++ \beta_{nodal\_v}
+\sin\left(\frac{2\pi t}{18.613}\right) \\
+&amp;\quad + \varphi h(t-1) + \epsilon_t
+\end{aligned}
+\tag{2.3}\]</span></span></p>
+<p>Waarbij <span class="math inline">\(beta_{\text{constante}}\)</span> de zeespiegel is bij het referentiejaar (we kiezen hiervoor 1970), en <span class="math inline">\(beta_{\text{trend}}\)</span> het lineaire deel van de trend.</p>
+<p>De term <span class="math inline">\(\varphi h(t-1)\)</span> is de autocorrelatieterm. Deze wordt toegevoegd om het effect van een hoge zeespiegel op de zeespiegel van het volgende jaar mee te nemen in de berekening van de onzekerheid. Zie <span class="citation" data-cites="Baart2019">Fedor Baart e.a. (<a href="05_literatuur.html#ref-Baart2019" role="doc-biblioref">2019</a>)</span> voor meer informatie hierover.</p>
+<p>Voor de term <span class="math inline">\(versnelling\)</span> kan in vergelijking <a href="#eq-gedetailleerd" class="quarto-xref">Vergelijking&nbsp;<span>2.3</span></a> het volgende ingevuld worden bij een gebroken lineaire trend met een knikpunt in 1993 (<a href="#sec-versnelling-methods" class="quarto-xref"><span>Paragraaf 2.2.4</span></a>):</p>
+<p><span id="eq-brokentrend"><span class="math display">\[\beta_{1993} (t-1993)(t&gt;=1993) \tag{2.4}\]</span></span></p>
+<p>Voor de term <span class="math inline">\(versnelling\)</span> kan in <a href="#eq-gedetailleerd" class="quarto-xref">Vergelijking&nbsp;<span>2.3</span></a> de volgende term ingevuld worden bij een gebroken kwadratische trend die begint in 1960 (<a href="#sec-versnelling-methods" class="quarto-xref"><span>Paragraaf 2.2.4</span></a>):</p>
+<p><span id="eq-brokenquadratic"><span class="math display">\[\beta_{1960} (t-1960)^2(t&gt;=1960) \tag{2.5}\]</span></span></p>
+<p>In het geval van een lineair model (zonder versnelling) wordt de term <span class="math inline">\(versnelling\)</span> weggelaten.</p>
+</section>
+</section>
+<section id="sec-altimetrie" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="sec-altimetrie"><span class="header-section-number">2.3</span> Metingen van het zeeniveau met satellieten (altimetrie)</h2>
+<p>Getijdemeetstations meten de zeespiegel ten opzichte van een verticale referentie op land. Hieruit wordt een <em>relatieve zeespiegelstijging</em> berekend. Sinds 1993 zijn er satellieten die zeespiegelstand meten op volle zee ten opzichte van het middelpunt van de aarde. De zeespiegelstijging die hieruit berekend wordt heet <em>absolute zeespiegelstijging</em>. In de Zeespiegelmonitor vergelijken we deze twee met elkaar. Hieronder is een korte beschrijving van metingen per satelliet.</p>
+<p>Bij het meten van de waterhoogte worden satellieten op twee manieren ingezet.</p>
+<ul>
+<li>Het meten van de hoogte van het wateroppervlak ten opzichte van het middelpunt van de aarde of een bepaalde geoïde (<a href="07_appendix_B.html#fig-waarmingen-combined" class="quarto-xref">Figuur&nbsp;<span>B.2</span></a> linker paneel).</li>
+<li>Het meten van de hoogte van het meetinstrument (direct of indirect) van een getijdemeetstation (<a href="07_appendix_B.html#fig-waarmingen-combined" class="quarto-xref">Figuur&nbsp;<span>B.2</span></a> rechter paneel.</li>
+</ul>
+<p>Dit hoofdstuk bespreekt de eerste variant: het direct meten van de waterspiegel.</p>
+<section id="beschikbare-satellieten-en-metingen" class="level3" data-number="2.3.1">
+<h3 data-number="2.3.1" class="anchored" data-anchor-id="beschikbare-satellieten-en-metingen"><span class="header-section-number">2.3.1</span> Beschikbare satellieten en metingen</h3>
+<div id="fig-tijdlijn-satellieten" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-tijdlijn-satellieten-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="images/TimelineAltimetry_v202504.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figuur&nbsp;2.3: Tijdlijn van satellieten vanaf 1993 tot 2030 [@Aviso2022Timeline]"><img src="images/TimelineAltimetry_v202504.png" class="img-fluid figure-img" style="width:100.0%"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-tijdlijn-satellieten-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figuur&nbsp;2.3: Tijdlijn van satellieten vanaf 1993 tot 2030 <span class="citation" data-cites="Aviso2022Timeline">(<a href="05_literatuur.html#ref-Aviso2022Timeline" role="doc-biblioref">Aviso+ 2022</a>)</span>
+</figcaption>
+</figure>
+</div>
+<p>In 1993 begonnen de eerste altimetriesatelieten met meten. De eerste satelliet was Topex/Poseidon, gevolgd door Jason-1, Jason-2, Jason-3 en de Sentinel-6A/B satellieten <span class="citation" data-cites="Aviso2022Timeline">(<a href="05_literatuur.html#ref-Aviso2022Timeline" role="doc-biblioref">Aviso+ 2022</a>)</span>. In het begin van de metingen was de resolutie van de satellietmetingen beperkt tot 1 keer per 10 dagen en de ruimtelijke resolutie was beperkt tot 10-20 km. In de loop der jaren is de resolutie verbeterd.</p>
+<p>Het belangrijkste gebruik van satellietgegevens voor de zeespiegel loopt via het gecombineerde resultaat van meerdere satelieten. De observaties van één missie zijn voor de zeespiegelstand te beperkt in zowel tijd als ruimte. Vanaf 1993 tot heden is een lange tijdreeks opgebouwd van het gecombineerde resultaat. Het probleem van de beperkte kwaliteit bij de kust blijft echter bestaan. Nieuwe technieken, bijvoorbeeld het toevoegen van de <a href="#acronyms_SWOT">Surface Water and Ocean Topography (SWOT)</a> satelliet hebben gezorgd voor een verkleining van de error factor, maar voor de toepassing van de Zeespiegelmonitor is deze onzekerheid nog te hoog.</p>
+<p>Daarnaast is het voor een nauwkeurige vergelijking met de in-situ metingen van de getijdestations nodig om de gemeten hoogtes ten opzichte van hetzelfde verticale referentievlak te bepalen. Satellietgegevens worden berekend ten opzichte van een gemiddeld niveau over een bepaalde periode (anomaliën), zonder informatie over het absolute referentieniveau. Hiermee zijn alleen trends met elkaar te vergelijken <span class="citation" data-cites="Stolte2022">(<a href="05_literatuur.html#ref-Stolte2022" role="doc-biblioref">Stolte e.a. 2022</a>)</span>. Dit rapport gebruikt daarom niet de trend uit satellietgegevens, maar vergelijkt de bepaalde zeespiegelstijging met deze trends. Daarnaast vindt monitoring plaats van de wetenschappelijke ontwikkelingen op het gebied van satellietmetingen en de verwerking hiervan. Hiermee wordt bijgehouden of satellietdata ook een andere rol in de Zeespiegelmonitor zou kunnen gaan spelen.</p>
+</section>
+<section id="verwachting-voor-de-toekomst-en-toepassing-voor-zeespiegelmonitor" class="level3" data-number="2.3.2">
+<h3 data-number="2.3.2" class="anchored" data-anchor-id="verwachting-voor-de-toekomst-en-toepassing-voor-zeespiegelmonitor"><span class="header-section-number">2.3.2</span> Verwachting voor de toekomst en toepassing voor zeespiegelmonitor</h3>
+<p>Het voortzetten van de satelietmeetreeks en het verbeteren van kwaliteit nabij de kust zijn de belangrijkste punten om het gebruik van satelietgegevens in de zeespiegelmonitor te vergroten <span class="citation" data-cites="Aviso2022Timeline">(<a href="05_literatuur.html#ref-Aviso2022Timeline" role="doc-biblioref">Aviso+ 2022</a>)</span> <span class="citation" data-cites="Ballarotta2025">(<a href="05_literatuur.html#ref-Ballarotta2025" role="doc-biblioref">Ballarotta e.a. 2025</a>)</span>. In de toekomst gaat het <a href="#acronyms_S3NG_T">Sentinel-3 Next Generation (S3NG-T)</a> programma een belangrijke rol spelen in het verbeteren van de kwaliteit van de metingen in kustgebieden. Deze satellieten zullen de klassieke altimetrie combineren met een vergelijkbare sensor als <a href="#acronyms_SWOT">SWOT</a>. Daarnaast is het doel een 5-day revisit periode te realiseren en een ruimtelijke resolutie van 50 km te bereiken <span class="citation" data-cites="Egido2025">(<a href="05_literatuur.html#ref-Egido2025" role="doc-biblioref">Egido 2025</a>)</span>. Deze ontwikkelingen zijn nog in de startfase, met verschillende verwachtingen van lanceringsdatum (2030-2034) <span class="citation" data-cites="CEOSdatabase2026">(<a href="05_literatuur.html#ref-CEOSdatabase2026" role="doc-biblioref">Database 2026</a>)</span>.</p>
+</section>
+</section>
+<section id="sec-budget-methode" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="sec-budget-methode"><span class="header-section-number">2.4</span> Zeespiegelcomponenten</h2>
+<p>Naast een statistische analyse van de meetgegevens kan ook geprobeerd worden de zeespiegel te beschrijven aan de hand van de onderliggende processen. Dit kan extra inzicht geven over de invloed van verschillende processen of de lokale zeespiegelveranderingen. Een aantal van de fysische processen die zeespiegelverandering veroorzaken, zoals opwarming van het oceaanwater en het smelten van gletsjers en ijskappen worden gemeten met in-situ- en satellietmetingen. Er wordt gebruik gemaakt van aardmodellen van zwaartekracht, rotatie en elastische vervorming van het land om het smelten van landijs te koppelen aan veranderingen in de relatieve zeespiegel langs de kust. Zo kan gecontroleerd worden of de som van de fysische mechanismen die invloed hebben op zeespiegelverandering in lijn ligt met de zeespiegelwaarnemingen. In de afgelopen 10 jaar is grote vooruitgang geboekt om de balans (<span class="citation" data-cites="frederikse_closing_2016">Frederikse e.a. (<a href="05_literatuur.html#ref-frederikse_closing_2016" role="doc-biblioref">2016</a>)</span> en <span class="citation" data-cites="camargo_regionalizing_2023">Camargo e.a. (<a href="05_literatuur.html#ref-camargo_regionalizing_2023" role="doc-biblioref">2023</a>)</span>) te verfijnen, tot het punt dat deze methode nu een uitgebreid inzicht kan bieden in de componenten die bijdragen aan zeespiegelverandering langs de Nederlandse kust (<span class="citation" data-cites="le_bars_connecting_2025">Le Bars en Drijfhout (<a href="05_literatuur.html#ref-le_bars_connecting_2025" role="doc-biblioref">2025</a>)</span>).</p>
+<p>Eerdere zeespiegelmonitor rapporten bevatten al een bespreking van de oorzaken van zeespiegelstijging, maar het is voor het eerst dat er een volledige budget wordt getoond op interannuele tot multidecadale tijdschalen. Het hier gepresenteerde budget is ontwikkeld door het <a href="#acronyms_KNMI">Koninklijk Nederlands Meteorologisch Instituut (KNMI)</a> om de KNMI’23-zeespiegelscenario’s te berekenen (<span class="citation" data-cites="le_bars_constraining_2025">Le Bars, Keizer, en Drijfhout (<a href="05_literatuur.html#ref-le_bars_constraining_2025" role="doc-biblioref">2025</a>)</span>, <span class="citation" data-cites="le_bars_connecting_2025">Le Bars en Drijfhout (<a href="05_literatuur.html#ref-le_bars_connecting_2025" role="doc-biblioref">2025</a>)</span>). Het biedt een budget voor de gemiddelde zeespiegel van zes getijdenstations langs de kust (Vlissingen, Hoek van Holland, IJmuiden, Den Helder, Harlingen, Delfzijl). We merken drie verschillen op met de oorspronkelijk gepubliceerde resultaten (<span class="citation" data-cites="van_dorland_knmi_2023">Dorland e.a. (<a href="05_literatuur.html#ref-van_dorland_knmi_2023" role="doc-biblioref">2023</a>)</span>). Ten eerste begint de balans nu in 1960 in plaats van in 1993. Het jaar 1993 is nuttig omdat het vergelijking met satellietaltimetriegegevens mogelijk maakt, maar het gebruik van het jaar 1960 levert een langere tijdreeks op waarmee veranderingen op de lange termijn kunnen worden geanalyseerd. Ten tweede is de bijdrage van ijskappen na 2018 uitgebreid met behulp van de satellietmissies <a href="#acronyms_GRACE">Gravity Recovery and Climate Experiment (GRACE)</a> en <a href="#acronyms_GRACE_FO">Gravity Recovery and Climate Experiment Follow-on (GRACE-FO)</a>, in plaats van een lineaire extrapolatie van de oorspronkelijke tijdreeks van <span class="citation" data-cites="Frederikse2020">Frederikse e.a. (<a href="05_literatuur.html#ref-Frederikse2020" role="doc-biblioref">2020</a>)</span>. Ten derde is de balans bijgewerkt tot en met 2025, terwijl de oorspronkelijke liep tot en met 2021. De resultaten hiervan zijn te zien in <a href="03_resultaten.html#sec-budget" class="quarto-xref"><span>Paragraaf 3.9</span></a>.</p>
+</section>
+<section id="lijst-met-gebruikte-afkortingen" class="level2" data-number="2.5">
+<h2 data-number="2.5" class="anchored" data-anchor-id="lijst-met-gebruikte-afkortingen"><span class="header-section-number">2.5</span> Lijst met gebruikte afkortingen</h2>
+<dl>
+<dt><span id="acronyms_AIC">AIC</span></dt>
+<dd>
+Akaike Informatie Criterium, (een maat voor de goodness-of-fit van een model)
+</dd>
+<dt><span id="acronyms_ECMWF">ECMWF</span></dt>
+<dd>
+European Centre for Medium-Range Weather Forecasts
+</dd>
+<dt><span id="acronyms_ERA5">ERA5</span></dt>
+<dd>
+ECMWF ReAnalysis version 5
+</dd>
+<dt><span id="acronyms_GAM">GAM</span></dt>
+<dd>
+Generalized Additive Model
+</dd>
+<dt><span id="acronyms_GLM">GLM</span></dt>
+<dd>
+Generalized Linear Model
+</dd>
+<dt><span id="acronyms_GRACE">GRACE</span></dt>
+<dd>
+Gravity Recovery and Climate Experiment
+</dd>
+<dt><span id="acronyms_GRACE_FO">GRACE-FO</span></dt>
+<dd>
+Gravity Recovery and Climate Experiment Follow-on
+</dd>
+<dt><span id="acronyms_GTSM">GTSM</span></dt>
+<dd>
+Global Tide and Surge Model
+</dd>
+<dt><span id="acronyms_KNMI">KNMI</span></dt>
+<dd>
+Koninklijk Nederlands Meteorologisch Instituut
+</dd>
+<dt><span id="acronyms_NAP">NAP</span></dt>
+<dd>
+Normaal Amsterdams Peil
+</dd>
+<dt><span id="acronyms_PSMSL">PSMSL</span></dt>
+<dd>
+Permanent Service for Mean Sea Level
+</dd>
+<dt><span id="acronyms_RWS">RWS</span></dt>
+<dd>
+Rijkswaterstaat
+</dd>
+<dt><span id="acronyms_S3NG_T">S3NG-T</span></dt>
+<dd>
+Sentinel-3 Next Generation
+</dd>
+<dt><span id="acronyms_SWOT">SWOT</span></dt>
+<dd>
+Surface Water and Ocean Topography
+</dd>
+<dt><span id="acronyms_WADAR">WADAR</span></dt>
+<dd>
+Water Data Archief (RWS)
+</dd>
+</dl>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-Aleksandrova2026" class="csl-entry" role="listitem">
+Aleksandrova, N., J. Veenstra, en S. Muis. 2025. <span>‘Global dataset of storm surges and extreme sea levels for 1950–2024 based on the ERA5 climate reanalysis’</span>. <em>Earth System Science Data Discussions</em> 2025: 1–22. <a href="https://doi.org/10.5194/essd-2025-471">https://doi.org/10.5194/essd-2025-471</a>.
+</div>
+<div id="ref-Aviso2022Timeline" class="csl-entry" role="listitem">
+Aviso+. 2022. <span>‘<span>Timeline of Modern Radar Altimetry Missions</span>’</span>. Aviso+. <a href="https://doi.org/10.24400/527896/A02-2022.001">https://doi.org/10.24400/527896/A02-2022.001</a>.
+</div>
+<div id="ref-Baart2012e" class="csl-entry" role="listitem">
+Baart, Fedor, Pieter H A J M Van Gelder, John De Ronde, en Mark Van Koningsveld. 2012. <span>‘<span>The effect of the 18.6-year lunar nodal cycle on regional sea-level rise estimates</span>’</span>. <em>Journal of Coastal Research</em> 28 (2): 511–16. <a href="https://doi.org/10.2112/JCOASTRES-D-11-00169.1">https://doi.org/10.2112/JCOASTRES-D-11-00169.1</a>.
+</div>
+<div id="ref-Baart2019" class="csl-entry" role="listitem">
+Baart, Fedor, Guus Rongen, Marc Hijma, Henk Kooi, Renske De Winter, en Robin Nicolai. 2019. <span>‘<span>Zeespiegelmonitor 2018, De stand van zaken rond de zeespiegelstijging langs de Nederlandse kust.</span>’</span> Delft: Deltares. <a href="https://publications.deltares.nl/11202193{\_}000.pdf">https://publications.deltares.nl/11202193{\_}000.pdf</a>.
+</div>
+<div id="ref-Baart2012f" class="csl-entry" role="listitem">
+Baart, Fedor, Mark van Koningsveld, en M. J. F. Stive. 2012. <span>‘Trends in Sea-Level Trend Analysis’</span>. <em>Journal of Coastal Research</em> 28 (2): 311–15. <a href="https://doi.org/10.2112/JCOASTRES-11A-00024.1">https://doi.org/10.2112/JCOASTRES-11A-00024.1</a>.
+</div>
+<div id="ref-Baart2015" class="csl-entry" role="listitem">
+Baart, F., R. Leander, J. G. de Ronde, H. de Vries, V. Vuik, en R. Nicolai. 2015. <span>‘Zeespiegelmonitor 2014’</span>. 1209426.202. Deltares, HKV en KNMI.
+</div>
+<div id="ref-Ballarotta2025" class="csl-entry" role="listitem">
+Ballarotta, M., C. Ubelmann, V. Bellemin-Laponnaz, F. Le Guillou, G. Meda, C. Anadon, A. Laloue, e.a. 2025. <span>‘Integrating wide-swath altimetry data into Level-4 multi-mission maps’</span>. <em>Ocean Science</em> 21 (1): 63–80. <a href="https://doi.org/10.5194/os-21-63-2025">https://doi.org/10.5194/os-21-63-2025</a>.
+</div>
+<div id="ref-Becker2009" class="csl-entry" role="listitem">
+Becker, M., M. Karpytchev, M. Davy, en K. Doekes. 2009. <span>‘<span>Impact of a shift in mean on the sea level rise: Application to the tide gauges in the Southern Netherlands</span>’</span>. <em>Continental Shelf Research</em> 29 (4): 741–49. <a href="https://doi.org/10.1016/j.csr.2008.12.005">https://doi.org/10.1016/j.csr.2008.12.005</a>.
+</div>
+<div id="ref-Bult2024" class="csl-entry" role="listitem">
+Bult, Sterre V., Dewi Le Bars, Ivan D. Haigh, en Theo Gerkema. 2024. <span>‘<span>The Effect of the 18.6-Year Lunar Nodal Cycle on Steric Sea Level Changes</span>’</span>. <em>Geophysical Research Letters</em> 51 (8). <a href="https://doi.org/10.1029/2023GL106563">https://doi.org/10.1029/2023GL106563</a>.
+</div>
+<div id="ref-camargo_regionalizing_2023" class="csl-entry" role="listitem">
+Camargo, Carolina M. L., Riccardo E. M. Riva, Tim H. J. Hermans, Eike M. Schütt, Marta Marcos, Ismael Hernandez-Carrasco, en Aimée B. A. Slangen. 2023. <span>‘Regionalizing the sea-level budget with machine learning techniques’</span>. <em>Ocean Science</em> 19 (1): 17–41. <a href="https://doi.org/10.5194/os-19-17-2023">https://doi.org/10.5194/os-19-17-2023</a>.
+</div>
+<div id="ref-Church2011" class="csl-entry" role="listitem">
+Church, John A., en Neil J. White. 2011. <span>‘Sea-Level Rise from the Late 19th to the Early 21st Century’</span>. <em>Surveys in Geophysics</em> 32: 585–602. <a href="https://doi.org/10.1007/s10712-011-9119-1">https://doi.org/10.1007/s10712-011-9119-1</a>.
+</div>
+<div id="ref-Cleveland1996" class="csl-entry" role="listitem">
+Cleveland, William S, en Clive Loader. 1996. <span>‘<span>Smoothing by Local Regression: Principles and Methods</span>’</span>. In <em>Statistical Theory and Computational Aspects of Smoothing</em>, onder redactie van Wolfgang Härdle en Michael G Schimek, 10–49. Heidelberg: Physica-Verlag HD.
+</div>
+<div id="ref-Dangendorf2019" class="csl-entry" role="listitem">
+Dangendorf, Sönke, Carling Hay, Francisco M Calafat, Marta Marcos, Christopher G Piecuch, Kevin Berk, en Jürgen Jensen. 2019. <span>‘<span>Persistent acceleration in global sea-level rise since the 1960s</span>’</span>. <em>Nature Climate Change</em> 9 (9): 705–10. <a href="https://doi.org/10.1038/s41558-019-0531-8">https://doi.org/10.1038/s41558-019-0531-8</a>.
+</div>
+<div id="ref-CEOSdatabase2026" class="csl-entry" role="listitem">
+Database, CEOS. 2026. <span>‘S3NGT-A Satellite Mission Summary | CEOS Database’</span>. The European Space Agency. <a href="https://database.eohandbook.com/database/missionsummary.aspx?missionID=1469">https://database.eohandbook.com/database/missionsummary.aspx?missionID=1469</a>.
+</div>
+<div id="ref-van_dorland_knmi_2023" class="csl-entry" role="listitem">
+Dorland, R. van, J. Beersma, J. Bessembinder, N. Bloemendaal, H. van den Brink, M. Brotons Blanes, S. Drijfhout, e.a. 2023. <span>‘<span>KNMI</span> <span>National</span> <span>Climate</span> <span>Scenarios</span> 2023 for the <span>Netherlands</span>’</span>. {KNMI} {Scientific} {Report} WR-23-02. Royal Netherlands Meteorological Institute (KNMI).
+</div>
+<div id="ref-Egido2025" class="csl-entry" role="listitem">
+Egido, Alejandro. 2025. <span>‘The Sentinel-3 Next Generation Topography Copernicus Altimetry Mission: Enhancing Continuity, Performance and Observational Capabilities’</span>. EOP-SME, The European Space Agency. <a href="https://lps25.esa.int/lps25-presentations/presentations/329/_329.pdf">https://lps25.esa.int/lps25-presentations/presentations/329/_329.pdf</a>.
+</div>
+<div id="ref-Frederikse2020" class="csl-entry" role="listitem">
+Frederikse, Thomas, Felix Landerer, Lambert Caron, Surendra Adhikari, David Parkes, Vincent W. Humphrey, Sönke Dangendorf, e.a. 2020. <span>‘<span>The causes of sea-level rise since 1900</span>’</span>. <em>Nature</em> 584 (7821): 393–97. <a href="https://doi.org/10.1038/s41586-020-2591-3">https://doi.org/10.1038/s41586-020-2591-3</a>.
+</div>
+<div id="ref-frederikse_closing_2016" class="csl-entry" role="listitem">
+Frederikse, Thomas, Riccardo Riva, Marcel Kleinherenbrink, Yoshihide Wada, Michiel van den Broeke, en Ben Marzeion. 2016. <span>‘Closing the sea level budget on a regional scale: <span>Trends</span> and variability on the <span>Northwestern</span> <span>European</span> continental shelf’</span>. <em>Geophysical Research Letters</em> 43 (20): 10, 864–10, 872. <a href="https://doi.org/10.1002/2016GL070750">https://doi.org/10.1002/2016GL070750</a>.
+</div>
+<div id="ref-Honingh2021" class="csl-entry" role="listitem">
+Honingh, D, J Leenders, en B Strijker. 2021. <span>‘<span>Werkwijze inmeten zeespiegelstand hoofdgetijdenstations</span>’</span>. Lelystad: HKV.
+</div>
+<div id="ref-Jevrejeva2014" class="csl-entry" role="listitem">
+Jevrejeva, S., J. C. Moore, A. Grinsted, A. P. Matthews, en G. Spada. 2014. <span>‘Trends and acceleration in global and regional sea levels since 1807’</span>. <em>Global and Planetary Change</em> 113 (0): 11–22. https://doi.org/<a href="http://dx.doi.org/10.1016/j.gloplacha.2013.12.004">http://dx.doi.org/10.1016/j.gloplacha.2013.12.004</a>.
+</div>
+<div id="ref-Keizer2022" class="csl-entry" role="listitem">
+Keizer, I, D Le Bars, C de Valk, A Jüling, R van de Wal, en S Drijfhout. 2022. <span>‘<span>The acceleration of sea-level rise along the coast of the Netherlands started in the 1960s</span>’</span>. <em>EGUsphere</em> 2022: 1–21. <a href="https://doi.org/10.5194/egusphere-2022-935">https://doi.org/10.5194/egusphere-2022-935</a>.
+</div>
+<div id="ref-le_bars_connecting_2025" class="csl-entry" role="listitem">
+Le Bars, Dewi, en Sybren Drijfhout. 2025. <span>‘Connecting the <span>Past</span> and the <span>Future</span> to <span>Build</span> <span>Regional</span> <span>Sea</span>-<span>Level</span> <span>Projections</span>’</span>. <em>Earth’s Future</em> 13 (8): e2024EF005623. <a href="https://doi.org/10.1029/2024EF005623">https://doi.org/10.1029/2024EF005623</a>.
+</div>
+<div id="ref-le_bars_constraining_2025" class="csl-entry" role="listitem">
+Le Bars, Dewi, Iris Keizer, en Sybren Drijfhout. 2025. <span>‘Constraining local ocean dynamic sea-level projections using observations’</span>. <em>Ocean Science</em> 21 (4): 1303–14. <a href="https://doi.org/10.5194/os-21-1303-2025">https://doi.org/10.5194/os-21-1303-2025</a>.
+</div>
+<div id="ref-Muis2023" class="csl-entry" role="listitem">
+Muis, Sanne, Jeroen C. J. H. Aerts, José A. Á. Antolínez, Job C. Dullaart, Trang Minh Duong, Li Erikson, Rein J. Haarsma, e.a. 2023. <span>‘Global Projections of Storm Surges Using High-Resolution CMIP6 Climate Models’</span>. <em>Earth’s Future</em> 11 (9): e2023EF003479. https://doi.org/<a href="https://doi.org/10.1029/2023EF003479">https://doi.org/10.1029/2023EF003479</a>.
+</div>
+<div id="ref-Slangen2016" class="csl-entry" role="listitem">
+Slangen, Aimée B A, John A Church, Cecile Agosta, Xavier Fettweis, Ben Marzeion, en Kristin Richter. 2016. <span>‘<span>Anthropogenic forcing dominates global mean sea-level rise since 1970</span>’</span>. <em>Nature Climate Change</em> 6 (7): 701–5. <a href="https://doi.org/10.1038/nclimate2991">https://doi.org/10.1038/nclimate2991</a>.
+</div>
+<div id="ref-Stocker2013" class="csl-entry" role="listitem">
+Stocker, Thomas F, Dahe Qin, Gian-Kasper Plattner, Melinda Tignor, Simon K Allen, Judith Boschung, Alexander Nauels, e.a. 2013. <span>‘Climate Change 2013. The Physical Science Basis. Working Group I Contribution to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change-Abstract for decision-makers’</span>. Groupe d’experts intergouvernemental sur l’evolution du climat/Intergovernmental Panel on Climate Change-IPCC.
+</div>
+<div id="ref-Stolte2022" class="csl-entry" role="listitem">
+Stolte, Willem, Fedor Baart, Sanne Muis, Marc Hijma, Marcel Taal, Dewi Le Bars, en Sybren Drijfhout. 2022. <span>‘<span>Zeespiegelmonitor</span>’</span>. Delft: Deltares, KNMI, HKV.
+</div>
+<div id="ref-Visser2015" class="csl-entry" role="listitem">
+Visser, Hans, Sönke Dangendorf, en Arthur C. Petersen. 2015. <span>‘A review of trend models applied to sea level data with reference to the <span>“acceleration-deceleration debate”</span>’</span>. <em>Journal of Geophysical Research: Oceans</em> 120 (6): 3873–95. <a href="https://doi.org/10.1002/2015JC010716">https://doi.org/10.1002/2015JC010716</a>.
+</div>
+<div id="ref-Watson2016" class="csl-entry" role="listitem">
+Watson, Phil J. 2016. <span>‘Identifying the best performing time series analytics for sea level research’</span>. In <em>Time Series Analysis and Forecasting</em>, 261–78. Springer.
+</div>
+<div id="ref-Woodworth2012" class="csl-entry" role="listitem">
+Woodworth, Philip L. 2012. <span>‘<span>A note on the nodal tide in sea level records</span>’</span>. <em>Journal of Coastal Research</em> 28 (2): 316–23. <a href="https://doi.org/10.2112/JCOASTRES-D-11A-00023.1">https://doi.org/10.2112/JCOASTRES-D-11A-00023.1</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Gekopieerd!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Gekopieerd!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./01_inleiding.html" class="pagination-link" aria-label="Inleiding">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Inleiding</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./03_resultaten.html" class="pagination-link" aria-label="Resultaten">
+        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Resultaten</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Zeespiegelmonitor 2026</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>
