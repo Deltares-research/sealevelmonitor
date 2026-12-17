@@ -188,18 +188,38 @@ current_df %>%
 ```
 
 ```{r zeespiegelmetingenGemiddeld, fig.width=8, fig.height=5, fig.cap="Jaarlijks gemiddelde zeespiegel voor gemiddelde van stations langs de Nederlandse kust."}
+
+shapes <- c(
+  "gemeten" = 17,
+  "gemeten - wind" = 16
+)
+
+okabe_ito <- c(
+  "#E69F00",# "#56B4E9", "#009E73", "#F0E442",
+  "#0072B2"#, "#D55E00", "#CC79A7", "#999999"
+)
+
 p <- current_df %>%
   dplyr::filter(grepl("Netherlands", station)) %>%
-ggplot(aes(year, height / 10)) +
-  geom_point(alpha = 1, aes(color = station), shape = 21, fill = "white", size = 1) +
-  geom_line(alpha = 0.5, aes(color = station), linewidth = 0.75) +
+ggplot(aes(x = year)) +
+  geom_point(aes(y = height / 10, color = station, shape = "gemeten"), size = 2, alpha = 1) +
+  geom_point(aes(y = (height - surge_anomaly) / 10, color = station, shape = "gemeten - wind"), alpha = 1,  size = 3) +
+  # geom_line(alpha = 0.5, aes(color = station), linewidth = 0.75) +
   xlab("jaar") + ylab("gemeten zeespiegel in cm NAP (2005)") +
   theme_light() +
-  theme(legend.position = "bottom")
+  theme(legend.position = "bottom", legend.title = element_blank()) +
+  scale_shape_manual(values = shapes) +
+  scale_colour_manual(values = okabe_ito)
+  # scale_color_manual(values = colors)
 # ggplotly(p) %>% layout(legend = list(x = 0.05, y = 0.95))
 p
 
-ggsave("zeespiegelmetingenGemiddelde.png", path = params$imagepath)
+
+
+if(params$overwrite){
+  ggsave("zeespiegelmetingenGemiddelde.png", path = params$imagepath, height = 4, width = 7)
+}
+
 ```
 
 ### Sea level high years
@@ -227,8 +247,6 @@ The expected storm surge per year is determined using output of the Global Tide 
 ```{r gtsm-surge-anomalie, fig.width=6, fig.height=4, fig.cap="Modelled surge anomaly (deviation of storm surge from long year avearge). The yearly averages surge is calculated for 1950 - now. For earlier years, an average surge is assumed." }
 
 p <- current_df %>%
-  # filter(!grepl("Netherlands", station)) %>%
-  # filter(station == "IJmuiden") %>%
 ggplot(aes(year, surge_anomaly / 10)) +
   geom_point(alpha = 1, aes(color = station), shape = 21, fill = "white", size = 1) +
   geom_line(alpha = 0.5, aes(color = station), linewidth = 0.75) +
@@ -258,7 +276,6 @@ In the regression equation, nodal tide is one of the components and is estimated
 
 ```{r nest-per-station}
 byStation <- current_df %>%
-  filter(year > params$startyear) %>%
   addBreakPoints() %>%
   dplyr::group_by(station) %>%
   tidyr::nest() %>%
@@ -565,6 +582,13 @@ The broken linear model is chosen as the preferred candidate because it gave a b
 
 ```{r}
 # extract models to compare
+bs <- models %>% 
+  filter(
+    station == "Netherlands (without Delfzijl)",
+    modeltype == "broken_squared"
+  ) %>%
+  select(model) %>% unlist(recursive = F) %>% unname() 
+ 
 bl <- models %>% 
   filter(
     station == "Netherlands (without Delfzijl)",
@@ -636,6 +660,8 @@ ggplot(aes(x = year)) +
   xlab("jaar") + ylab("zeespiegel in cm t.o.v. NAP(2005)") +
   theme(legend.title=element_blank())
 
+ggsave("prediction-plot_preferred-model-1.png", path = params$imagepath, width = 8, height = 5)
+
 ```
 
 ```{r prediction-plot_preferred-model2, eval=T, fig.height=3, fig.width=8, fig.cap= "Observed (corrected for surge anomaly) and predicted sea level for averaged station and the preferred model. "}
@@ -665,6 +691,8 @@ parameterTable %>%
   ggplot(aes(station, estimate)) +
   geom_col(aes(fill = term)) +
   ylab("zss in mm/jaar")
+
+ggsave("zss-mainstations-1.png", path = params$imagepath, width = 7, height = 3)
 
 ```
 

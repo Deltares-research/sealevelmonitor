@@ -1,11 +1,45 @@
 
 
+::: {.content-visible when-format="html"}
+
+::: {.report-cover} 
+
+::: {.report-cover-text}
+
+# Zeespiegelmonitor 2026 {-}
+
+### De stand van zaken over de zeespiegel {-}
+
+Willem Stolte, Marcel Taal, Marc Hijma, Nathalie Dees en Martin Verlaan (Deltares)
+
+Dorien Honingh (HKV Lijn in Water)
+
+December 2026 
+
+::: 
+
+:::
+
+::: {.cover-caption} 
+
+Foto: Getijdemeetstation Hoek van Holland en een illustratie uit de infographics uit bijlage B. 
+
+:::
+
+:::
+
 
 # Voorwoord {.unnumbered}
 
-**Disclaimer**
+::: {.content-visible when-meta="is-concept"}
 
-Dit is een work-in-progress versie van de Zeespiegelmonitor. Niets hieruit mag worden gebruikt zonder expliciete toestemming van de eerste auteur. 
+Let op: dit document heeft de status concept.
 
-De Zeespiegelmonitor rapporteert elke 4 jaar uitgebreid over de stand van zaken omtrent de zeespiegel aan de Nederlandse kust. Het onderzoek wordt uitgevoerd in opdracht van het Ministerie van Infrastructuur en Water Management in het kader van het kustbeleid. 
+De inhoud is voorlopig en kan nog worden gewijzigd. Aan deze versie kunnen geen definitieve conclusies worden verbonden.
 
+:::
+
+
+De Zeespiegelmonitor rapporteert elke 4 jaar uitgebreid over de stand van zaken omtrent de zeespiegel aan de Nederlandse kust. Het onderzoek wordt uitgevoerd in opdracht van het Ministerie van Infrastructuur en Waterstaat in het kader van het kustbeleid. 
+
+In dit rapport zijn bijdragen van Dewi Le Bars \acr{KNMI} verwerkt in @sec-budget-methode, @sec-budget, @sec-scenarios, @sec-ijmuiden en @sec-onzekerheid-zeespiegelbudgetten. 

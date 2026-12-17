@@ -1,64 +1,57 @@
-\documentclass[ddraft]{deltares_report}
+\documentclass[dutch, signature]{deltares_subsidy_report}
 
 $for(include-in-header)$
 $include-in-header$
 $endfor$
 
-
-% \providecommand{\tightlist}{%
-%   \setlength{\itemsep}{0pt}
-%   \setlength{\parskip}{0pt}
-% }
 \providecommand{\tightlist}{\relax}
 \providecommand{\pandocbounded}[1]{#1}
 
-% \usepackage{tcolorbox}
-% \tcbuselibrary{skins}
-% \tcbuselibrary{breakable}
-% \usepackage{xcolor}
-% 
-% \definecolor{quarto-callout-note-color}{RGB}{7,89,133}
-% \definecolor{quarto-callout-tip-color}{RGB}{0,128,0}
-% \definecolor{quarto-callout-warning-color}{RGB}{255,140,0}
-% \definecolor{quarto-callout-important-color}{RGB}{220,20,60}
-% \definecolor{quarto-callout-caution-color}{RGB}{178,34,34}
+\widowpenalties=1 10000 %dont break paragraphs over pages
+\raggedbottom %dont break paragraphs over pages
+
+$if(frontcover)$ 
+\renewcommand{\FrontCover}{% 
+  \includegraphics[width=182mm,height=182mm,keepaspectratio
+  ]{$frontcover$}
+} 
+$endif$
 
 \begin{document}
 
-\title{Zeespiegelmonitor}
-\subtitle{2023-2026}
-\author{Stolte, Willem et al.}
-% \partner{Partners}
+\title{$title$}
+\subtitle{$subtitle$}
+\author{$author$}
+\classification{$classification$}
 
-\client{Rijkswaterstaat, Ministerie van Infrastructuur en Watermanagement}
-\contact{Saskia van Gool}
-\reference{Reference}
-\keywords{Zeespiegelstijging, Kustbeleid, Zandsuppletie}
+\partner{$partner$}
 
-\version{0.1}
-\date{}
-\projectnumber{123456789}
-\documentid{Id}
-\status{Concept}
-\disclaimer{Disclaimer}
+\contact{$contact$}
+\reference{SITO PS - IenW}
+\keywords{$keywords$}
+
+\version{$version$}
+\date{$date$}
+\projectnumber{$projectnr$}
+\documentid{$documentid$}
+\status{$status$}
+\disclaimer{$disclaimer$}
 %\references{References}
 
-\authori{Stolte, W.}
+\authori{$auteuri$}
 \organisationi{Deltares}
-\authorii{Lebars, D.}
-\organisationii{KNMI}
-\versioni{0.9}
-\revieweri{Taal, M.}
-\approvali{Snippen, E}
-\publisheri{Deltares}
+\authorii{$auteurii$}
+\authoriii{$auteuriii$}
+\authoriv{$auteuriiii$}
+% \authorv{$auteuriiiii$}
+% \authorvi{$auteuriiiiii$}
+\versioni{$versioni$}
+\revieweri{$reviewer$}
+\approvali{$approvali$}
+\publisheri{$publisheri$}
+\coverPhoto{$coverphoto$}
 
-\summary{
-\lipsum[1]
-
-\lipsum[2]
-
-\lipsum[3]
-}
+\summary{$summary$}
 
 \deltarestitle
 %------------------------------------------------------------------------------
