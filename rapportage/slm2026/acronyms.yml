@@ -64,8 +64,8 @@ acronyms:
     #   longname: Ministerie van Economische Zaken en Klimaat
     - shortname: GAM
       longname: Generalized Additive Model
-    # - shortname: GIA
-    #   longname: Glacial Isostatic Adjustment, postglaciale opheffing
+    - shortname: GIA
+      longname: Glacial Isostatic Adjustment, postglaciale opheffing
     - shortname: GLM
       longname: Generalized Linear Model
     # - shortname: GLOSSIS
@@ -188,8 +188,8 @@ acronyms:
     #   longname: Nederlands Geoïdemodel 2004
     # - shortname: NOAA
     #   longname: National Oceanic and Atmospheric Administration
-    # - shortname: NWP
-    #   longname: Nauwkeurigheidswaterpassing
+    - shortname: NWP
+      longname: Nauwkeurigheidswaterpassing
     # - shortname: O1
     #   longname: Lunar diurnal constituent
     # - shortname: OGC
@@ -246,11 +246,13 @@ acronyms:
     #   longname: World Climate Research Programme
     # - shortname: WGS84
     #   longname: World Geodetic System 1984
+    - shortname: WADAR
+      longname: Water Data Archief (RWS)
     - shortname: WMO
       longname: World Meteorological organization
     # - shortname: ZSM
     #   longname: Zeespiegelmonitor
-    # - shortname: ZSS
-    #   longname: Zeespiegelstijging
+    - shortname: ZSS
+      longname: Zeespiegelstijging
 
 ---

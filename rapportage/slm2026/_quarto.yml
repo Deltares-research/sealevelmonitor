@@ -1,5 +1,6 @@
 project:
   type: book
+  title: "Zeespiegelmonitor 2026"
 
 execute: 
   echo: false
@@ -7,11 +8,12 @@ execute:
   message: false
   freeze: auto
 
+is-concept: false
+
 book:
   title: "Zeespiegelmonitor 2026"
-  author: "Willem Stolte, Dorien Honingh, Nathalie Dees, Marc Hijma, Martin Verlaan, Marcel Taal"
+  # author: "Willem Stolte, Dorien Honingh, Nathalie Dees, Marc Hijma, Martin Verlaan, Marcel Taal"
   date: today
-  image: images\gnss_satelliet.png
   page-navigation: true
   favicon: assets/icon-deltares.svg
   page-footer: 
@@ -24,7 +26,8 @@ book:
     pinned: true
   chapters:
     - index.qmd
-    - samenvatting.qmd
+    # - 005_acronyms.qmd
+    - 005_samenvatting.qmd
     - 01_inleiding.qmd
     # - 015_zeespiegelaspecten.qmd
     - 02_methodiek.qmd
@@ -38,18 +41,17 @@ book:
     - 09_appendix_D.qmd
     - 10_appendix_E.qmd
     - 11_appendix_F.qmd
-  # abstract: 
-  # description: "metadata for html version"
-  # references: "references.bib"
+
   output-file: "Zeespiegelmonitor_2026"
 #  delete_merged_file: true
 #  before_chapter_script: _common.R
+
 bibliography: 
   - bib/sealevel.bib
   - bib/dees.bib
   - bib/dewi.bib
 
-link-citations: false
+link-citations: true
 
 format:
   html:
@@ -58,21 +60,8 @@ format:
     css:
         - styles.css
         - draft.css
-  # pdf:
-  #   # documentclass: scrreprt
-  #   fig-width: 6
-  #   fig-height: 4
-  #   template: deltares-report-template.tex
-  #   # extra_dependencies: ["flafter"]
-  #   include-in-header:
-  #     - preamble.tex
-  #   pdf-engine: pdflatex
-  #   keep_tex: true
-  #   # biblio-config: false
-  #   cite-method: natbib   # natbib
-  # docx:
-  #   default
-
+        - cover.css
+    title-block-style: none
   
 filters:
   - acronyms
@@ -80,13 +69,13 @@ filters:
 acronyms:
   loa_title: "Lijst met afkortingen"
   insert_links: false
+  insert_loa: false
   id_prefix: "acronyms_"
   fromfile:
     - acronyms.yml
 
 lang:
   nl
-
 
 editor: source
 

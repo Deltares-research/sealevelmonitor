@@ -1053,9 +1053,7 @@ plotLongtermTrends <- function(
           "Lichte band: predictie-interval. "
         } else {
           ""
-        },
-        "Metingen zijn gecorrigeerd voor surge anomaly ",
-        "en het 18,6-jarige nodale getij."
+        }
       ),
       
       x = "Jaar",
