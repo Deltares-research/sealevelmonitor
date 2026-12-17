@@ -8,7 +8,7 @@ execute:
   message: false
   freeze: auto
 
-is-concept: true
+is-concept: false
 
 book:
   title: "Zeespiegelmonitor 2026"
@@ -26,7 +26,7 @@ book:
     pinned: true
   chapters:
     - index.qmd
-    - 005_acronyms.qmd
+    # - 005_acronyms.qmd
     - 005_samenvatting.qmd
     - 01_inleiding.qmd
     # - 015_zeespiegelaspecten.qmd

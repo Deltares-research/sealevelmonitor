@@ -386,7 +386,7 @@ p = plot_station_website_broken_linear(
     startyear = 1890)
 }
 
-if(params$modeltype == "broken_squared"){
+if(params$modeltype == "broken_squared"){m
 p = plot_station_website_broken_squared(
     stationi = params$station,
     predictions_all = all_predictions %>% 

@@ -286,8 +286,8 @@ plot_station_website_broken_linear <- function(
     annotation_custom(rlogo, xmin = 1993, xmax = 2015, ymin = -30, ymax = -25) +
     coord_cartesian(ylim = c(NA, NA)) +
     xlab("jaar") +
-    ylab("zeespiegel in cm tov NAP (2005)") +
-    labs(subtitle = "Gecorrigeerde zeespiegel (GTSM) en trends") +
+    ylab(expression("zeespiegel in cm tov" ~ NAP[2005])) +
+    labs(subtitle = "ZSM 2026: Gecorrigeerde zeespiegel (GTSM) en trends") +
     theme_light() +
     theme(
       strip.text.y = element_text(angle = 0)) +
@@ -415,8 +415,8 @@ plot_station_website_broken_squared <- function(
     annotation_custom(rlogo, xmin = 1993, xmax = 2025, ymin = -25, ymax = -20) +
     coord_cartesian(ylim = c(NA, NA)) +
     xlab("jaar") +
-    ylab("zeespiegel in cm tov NAP (2005)") +
-    labs(subtitle = "Gecorrigeerde zeespiegel (GTSM) en trends") +
+    ylab(expression("zeespiegel in cm tov" ~ NAP[2005])) +
+    labs(subtitle = "ZSM 2026: Gecorrigeerde zeespiegel (GTSM) en trends") +
     theme_light() +
     theme(
       strip.text.y = element_text(angle = 0)) +
