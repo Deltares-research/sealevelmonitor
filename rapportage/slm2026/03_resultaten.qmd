@@ -186,7 +186,7 @@ De geprojecteerde zeespiegelwaarden van KNMI24 sluiten goed aan op de zeespiegel
 
 :::{#fig-metingen-projecties}
 
-![](images/metingen_projecties_combi.png){width=80%}
+![](images/metingen_projecties_combi.png){width=9v0%}
 
 Gemeten zeespiegel (gecorrigeerd voor windopzet en nodaal getij) gefit met het gebroken lineaire model (met 95% predictie-interval), en de KNMI projecties (met 95% betrouwbaarheid) voor de Nederlandse kust afgeleid van drie ICPP scenarios. 
 

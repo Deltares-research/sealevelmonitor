@@ -141,7 +141,7 @@ Het verkorten van de tijdserie kan ertoe leiden dat een ander voorkeursmodel als
 
 :::{#fig-kortere-tijdserie-kwadratisch}
 
-![](images/analysis_1950_2025.png){width=60%}
+![](images/analysis_1950_2025.png){width=80%}
 
 
 Analyse van zeespiegeltijdserie met een verkorte tijdserie (vanaf 1950) met de methodiek van de Zeespiegelmonitor. Door het weglaten van veel meetdata verschuift het voorkeursmodel van gebroken lineair naar gebroken kwadratisch.
@@ -158,7 +158,7 @@ Een eerste vergelijking van een GAM en GLM model met dezelfde methodiek en datas
  
 :::{#fig-gam-glm-zeespiegel}
 
-![](https://github.com/Deltares-research/sealevelmonitor/raw/main/analysis/sealevelmonitor/gam-knmi-analyse_files/figure-gfm/unnamed-chunk-6-1.png){width=80%}
+![](https://github.com/Deltares-research/sealevelmonitor/raw/main/analysis/sealevelmonitor/gam-knmi-analyse_files/figure-gfm/unnamed-chunk-6-1.png){width=90%}
 
 
 Vergelijking GAM en "broken linear" model voor de Nederlandse zeespiegelmetingen.
@@ -178,7 +178,7 @@ Bij toepassing op individuele stations, zijn de verschillen groter. Het GAM volg
 
 :::{#fig-gam-glm-zeespiegel-stations}
 
-![](https://github.com/Deltares-research/sealevelmonitor/raw/main/analysis/sealevelmonitor/gam-knmi-analyse_files/figure-gfm/gam-glm-all-1.png){width=80%}
+![](https://github.com/Deltares-research/sealevelmonitor/raw/main/analysis/sealevelmonitor/gam-knmi-analyse_files/figure-gfm/gam-glm-all-1.png){width=90%}
 
 Vergelijking van de snelheid van zeespiegelstijging zoals geschat met het GAM model en het "broken linear" model inclusief het betrouwbaarheidsinterval voor de zes hoofdstations.
 
